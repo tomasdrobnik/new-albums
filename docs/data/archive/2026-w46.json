@@ -1,0 +1,511 @@
+{
+ "week": 46,
+ "year": 2026,
+ "source_url": "https://musicserver.cz/clanek/80329/nove-desky-46-2026-od-take-that-pres-rammstein-po-soundtrack-ke-gta-vi/",
+ "published": "2026-11-25",
+ "release_note": "V pátek 20. listopadu vyšly tyto nové tituly:",
+ "fetched_at": "2026-11-25T23:42:24+00:00",
+ "albums": [
+  {
+   "id": "take-that__dreamers",
+   "artist": "Take That",
+   "title": "Dreamers",
+   "kind": "main",
+   "tags": [
+    "pop"
+   ],
+   "tags_raw": "pop"
+  },
+  {
+   "id": "rammstein__live-in-mexico-city",
+   "artist": "Rammstein",
+   "title": "Live In Mexico City",
+   "kind": "main",
+   "tags": [
+    "industrial metal"
+   ],
+   "tags_raw": "industriální metal"
+  },
+  {
+   "id": "ruzni__grand-theft-auto-vi-the-album",
+   "artist": "Různí",
+   "title": "Grand Theft Auto VI: The Album",
+   "kind": "main",
+   "tags": [
+    "různé"
+   ],
+   "tags_raw": "různé"
+  },
+  {
+   "id": "joshua-redman__if-ever-you-would-leave-us-we-play-for-rollins",
+   "artist": "Joshua Redman",
+   "title": "If Ever You Would Leave Us (We Play For Rollins)",
+   "kind": "main",
+   "tags": [
+    "jazz"
+   ],
+   "tags_raw": "jazz"
+  },
+  {
+   "id": "conway-the-machine__otis",
+   "artist": "Conway The Machine",
+   "title": "Otis",
+   "kind": "main",
+   "tags": [
+    "hip hop"
+   ],
+   "tags_raw": "hip hop"
+  },
+  {
+   "id": "trivium__crown-in-the-grave",
+   "artist": "Trivium",
+   "title": "Crown In The Grave",
+   "kind": "main",
+   "tags": [
+    "metalcore",
+    "thrash metal"
+   ],
+   "tags_raw": "metalcore / thrash metal"
+  },
+  {
+   "id": "traktor__best-of-25-let",
+   "artist": "Traktor",
+   "title": "Best Of 25 Let",
+   "kind": "main",
+   "tags": [
+    "hard rock",
+    "heavy metal"
+   ],
+   "tags_raw": "hard rock / heavy metal"
+  },
+  {
+   "id": "kurtizany-z-25-avenue__my-z-konce-sveta",
+   "artist": "Kurtizány z 25. Avenue",
+   "title": "My z konce světa",
+   "kind": "main",
+   "tags": [
+    "alternative rock",
+    "hard rock"
+   ],
+   "tags_raw": "alternativní rock / hard rock"
+  },
+  {
+   "id": "vladimir-javorsky__bocemuni",
+   "artist": "Vladimír Javorský",
+   "title": "Bočemuni",
+   "kind": "main",
+   "tags": [
+    "alternative folk"
+   ],
+   "tags_raw": "alternativní folk"
+  },
+  {
+   "id": "m-n-dream__m-n-l-gues",
+   "artist": "MØNØDREAM",
+   "title": "MØNØLØGUES",
+   "kind": "main",
+   "tags": [
+    "alternative rock",
+    "emo",
+    "nu-metal"
+   ],
+   "tags_raw": "alternativní rock / emo / nu-metal"
+  },
+  {
+   "id": "down__volume-v",
+   "artist": "Down",
+   "title": "Volume V",
+   "kind": "main",
+   "tags": [
+    "sludge metal"
+   ],
+   "tags_raw": "sludge metal"
+  },
+  {
+   "id": "suicide-silence__graceless",
+   "artist": "Suicide Silence",
+   "title": "Graceless",
+   "kind": "main",
+   "tags": [
+    "deathcore"
+   ],
+   "tags_raw": "deathcore"
+  },
+  {
+   "id": "alan-vega__live-at-max-s-kansas-city",
+   "artist": "Alan Vega",
+   "title": "Live At Max’s Kansas City",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "andrea-bocelli__rarities-collectors-edition",
+   "artist": "Andrea Bocelli",
+   "title": "Rarities: Collectors Edition",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "appleseed__morning-blue",
+   "artist": "Appleseed",
+   "title": "Morning Blue",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "b-b-king__the-montreux-years",
+   "artist": "B. B. King",
+   "title": "The Montreux Years",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bby__2",
+   "artist": "Bby",
+   "title": "2",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bob-weir__blue-mountain-10th-anniversary-deluxe-edition",
+   "artist": "Bob Weir",
+   "title": "Blue Mountain (10th Anniversary Deluxe Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bodywash__laughing-at-noise",
+   "artist": "Bodywash",
+   "title": "Laughing At Noise",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bon-iver__22-a-million-10th-anniversary-edition",
+   "artist": "Bon Iver",
+   "title": "22, A Million (10th Anniversary Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "cikho__stargazer",
+   "artist": "Cikho",
+   "title": "Stargazer",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "creed__weathered-25th-anniversary-deluxe-edition",
+   "artist": "Creed",
+   "title": "Weathered (25th Anniversary Deluxe Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "diana-krall__the-look-of-love-25th-anniversary-edition",
+   "artist": "Diana Krall",
+   "title": "The Look Of Love (25th Anniversary Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "don-was__live-dispatch-vol-1-blues-for-allah-26",
+   "artist": "Don Was",
+   "title": "Live Dispatch Vol. 1: Blues For Allah ’26",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "eric-clapton__the-road-to-escondido-20th-anniversary-enhanced-edition",
+   "artist": "Eric Clapton",
+   "title": "The Road To Escondido - 20th Anniversary Enhanced Edition",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "felsmann-tiley__reinterpretations-3",
+   "artist": "Felsmann + Tiley",
+   "title": "Reinterpretations #3",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "gautier-capucon__danny-elfman-cello-concerto-film-music",
+   "artist": "Gautier Capucon",
+   "title": "Danny Elfman: Cello Concerto & Film Music",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "gracie-abrams__daughter-from-hell-deluxe",
+   "artist": "Gracie Abrams",
+   "title": "Daughter From Hell (Deluxe)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "joe-strummer-003__the-101ers-years",
+   "artist": "Joe Strummer 003",
+   "title": "The 101Ers Years",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "laibach__musick-encore",
+   "artist": "Laibach",
+   "title": "Musick - Encore",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "lorenzo-senni__all-ages",
+   "artist": "Lorenzo Senni",
+   "title": "All Ages",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "louar__stunnaman",
+   "artist": "Louar",
+   "title": "Stunnaman",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "mez__electric-future-gangster",
+   "artist": "Mez",
+   "title": "Electric Future Gangster",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "micah-martin__all-i-need",
+   "artist": "Micah Martin",
+   "title": "All I Need",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "mph__here-forever",
+   "artist": "MPH",
+   "title": "Here, Forever",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "rafa__fuck-you-pay-me",
+   "artist": "Rafa",
+   "title": "Fuck You Pay Me",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "redd__heaven-s-here",
+   "artist": "Redd.",
+   "title": "Heaven’s Here",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "sebadoah__harmacy-30th-anniversary-expanded-edition",
+   "artist": "Sebadoah",
+   "title": "Harmacy (30th Anniversary Expanded Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "seether__rare-on-air",
+   "artist": "Seether",
+   "title": "Rare On Air",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "sheherazaad__khudgarzi",
+   "artist": "Sheherazaad",
+   "title": "Khudgarzi",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "sigur-ros__takk-bluray",
+   "artist": "Sigur Rós",
+   "title": "Takk... (BluRay)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "st-panther__east-side-love-story",
+   "artist": "St. Panther",
+   "title": "East Side Love Story",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "the-blasting-company__over-the-garden-wall-10th-anniversary",
+   "artist": "The Blasting Company",
+   "title": "Over The Garden Wall (10th Anniversary)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "valentin-hadjadj__coward-soundtrack",
+   "artist": "Valentin Hadjadj",
+   "title": "Coward (soundtrack)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "anna-mcclellan__south-of-dodge",
+   "artist": "Anna McClellan",
+   "title": "South Of Dodge",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "horsepower__happiest-day-of-my-life",
+   "artist": "Horsepower",
+   "title": "Happiest Day Of My Life",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "marsy__magic",
+   "artist": "Marsy",
+   "title": "Magic",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "mother-soki__act-2",
+   "artist": "Mother Soki",
+   "title": "Act 2",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "buena-vista-social-club__buena-vista-social-club-at-carnegie-hall",
+   "artist": "Buena Vista Social Club",
+   "title": "Buena Vista Social Club At Carnegie Hall",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "diana-krall__the-look-of-love",
+   "artist": "Diana Krall",
+   "title": "The Look Of Love",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "four-hundred-years__transmit-failure",
+   "artist": "Four Hundred Years",
+   "title": "Transmit Failure",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "gary-numan__dead-son-rising",
+   "artist": "Gary Numan",
+   "title": "Dead Son Rising",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "marillion__less-is-more",
+   "artist": "Marillion",
+   "title": "Less Is More",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "ok-band__disco-bonusy-supraphon",
+   "artist": "Ok Band",
+   "title": "Disco (+bonusy) (Supraphon)",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "rois__mo-lean",
+   "artist": "Róis",
+   "title": "Mo Léan",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "siouxsie-the-banshees__downside-up",
+   "artist": "Siouxsie & The Banshees",
+   "title": "Downside Up",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "suicidal-tendencies__join-the-army",
+   "artist": "Suicidal Tendencies",
+   "title": "Join The Army",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "tublatanka__vianocny-den-20th-anniversary-remaster",
+   "artist": "Tublatanka",
+   "title": "Vianočný deň (20th Anniversary Remaster)",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "zenaida-pally__operatic-recital",
+   "artist": "Zenaida Pally",
+   "title": "Operatic recital",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  }
+ ]
+}
