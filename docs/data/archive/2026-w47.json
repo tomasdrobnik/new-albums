@@ -1,0 +1,440 @@
+{
+ "week": 47,
+ "year": 2026,
+ "source_url": "https://musicserver.cz/clanek/80392/nove-desky-47-2026-od-bjork-pres-mortena-harketa-po-petera-gabriela/",
+ "published": null,
+ "release_note": "V pátek 27. listopadu vyšly tyto nové tituly:",
+ "fetched_at": "2026-12-03T17:23:54+00:00",
+ "albums": [
+  {
+   "id": "bjork__bjork-orkestral-with-the-hamrahli-choir",
+   "artist": "Björk",
+   "title": "Björk Orkestral With The Hamrahlíð Choir",
+   "kind": "main",
+   "tags": [
+    "art pop"
+   ],
+   "tags_raw": "art pop"
+  },
+  {
+   "id": "morten-harket__human-grace",
+   "artist": "Morten Harket",
+   "title": "Human Grace",
+   "kind": "main",
+   "tags": [
+    "pop"
+   ],
+   "tags_raw": "pop"
+  },
+  {
+   "id": "peter-gabriel__o-i",
+   "artist": "Peter Gabriel",
+   "title": "O\\i",
+   "kind": "main",
+   "tags": [
+    "art rock",
+    "progresivní pop"
+   ],
+   "tags_raw": "art rock / progresivní pop"
+  },
+  {
+   "id": "radim-hladik__cajovna-to-nejlepsi",
+   "artist": "Radim Hladík",
+   "title": "Čajovna / To nejlepší",
+   "kind": "main",
+   "tags": [
+    "rock",
+    "progressive rock"
+   ],
+   "tags_raw": "rock / progresivní rock"
+  },
+  {
+   "id": "aj-mclean__love-sex-money",
+   "artist": "AJ McLean",
+   "title": "Love, Sex & Money",
+   "kind": "main",
+   "tags": [
+    "pop",
+    "r'n'b"
+   ],
+   "tags_raw": "pop / r'n'b"
+  },
+  {
+   "id": "jiri-imlauf__pak",
+   "artist": "Jiří Imlauf",
+   "title": "Pak",
+   "kind": "main",
+   "tags": [
+    "alternative folk"
+   ],
+   "tags_raw": "alternativní folk"
+  },
+  {
+   "id": "goo-goo-dolls__borrowed",
+   "artist": "Goo Goo Dolls",
+   "title": "Borrowed",
+   "kind": "main",
+   "tags": [
+    "rock",
+    "pop rock",
+    "punk"
+   ],
+   "tags_raw": "rock / pop rock / punk"
+  },
+  {
+   "id": "neal-morse-the-resonance__river-of-light",
+   "artist": "Neal Morse & The Resonance",
+   "title": "River Of Light",
+   "kind": "main",
+   "tags": [
+    "progressive rock"
+   ],
+   "tags_raw": "progresivní rock"
+  },
+  {
+   "id": "lakeside-x__babylon-kids",
+   "artist": "Lakeside X",
+   "title": "Babylon Kids",
+   "kind": "main",
+   "tags": [
+    "synth pop",
+    "alternative rock",
+    "electronic"
+   ],
+   "tags_raw": "synth pop / alternativní rock / elektronika"
+  },
+  {
+   "id": "prince__live-in-las-vegas-2007",
+   "artist": "Prince",
+   "title": "Live In Las Vegas 2007",
+   "kind": "main",
+   "tags": [
+    "funk",
+    "soul"
+   ],
+   "tags_raw": "funk / soul"
+  },
+  {
+   "id": "molly-hatchet__lost-horizon",
+   "artist": "Molly Hatchet",
+   "title": "Lost Horizon",
+   "kind": "main",
+   "tags": [
+    "jižanský rock"
+   ],
+   "tags_raw": "jižanský rock"
+  },
+  {
+   "id": "sharlota__random",
+   "artist": "Sharlota",
+   "title": "Random",
+   "kind": "main",
+   "tags": [
+    "hip hop",
+    "rap",
+    "pop"
+   ],
+   "tags_raw": "hip hop / rap / pop"
+  },
+  {
+   "id": "vera-spinarova__to-nejlepsi-z-nejlepsiho",
+   "artist": "Věra Špinarová",
+   "title": "To nejlepší z nejlepšího",
+   "kind": "main",
+   "tags": [
+    "pop",
+    "rock",
+    "soul"
+   ],
+   "tags_raw": "pop / rock / soul"
+  },
+  {
+   "id": "air__coffret-4cd",
+   "artist": "Air",
+   "title": "Coffret (4CD)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bill-withers__bill-withers-in-concert-live-at-the-bbc",
+   "artist": "Bill Withers",
+   "title": "Bill Withers In Concert Live At The Bbc",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bluestaeb__do-me-wrong-mixtape",
+   "artist": "Bluestaeb",
+   "title": "Do Me Wrong (Mixtape)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "cliff-richard__number-ones",
+   "artist": "Cliff Richard",
+   "title": "Number Ones",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "cliff-richard__number-ones-exclusive",
+   "artist": "Cliff Richard",
+   "title": "Number Ones Exclusive",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "daniel-pemberton__project-hail-mary",
+   "artist": "Daniel Pemberton",
+   "title": "Project Hail Mary",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "gentle-giant__front-row-center-us-dates-1975-1980",
+   "artist": "Gentle Giant",
+   "title": "Front Row Center (Us Dates 1975 - 1980)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "kirk-ki__tre-day-baby-boy",
+   "artist": "Kirk $Ki",
+   "title": "Tre Day / Baby Boy",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "kylie-minogue__fever-25th-anniversary-edition",
+   "artist": "Kylie Minogue",
+   "title": "Fever (25th Anniversary Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "mono-inc__20-years-of-darkness",
+   "artist": "Mono Inc.",
+   "title": "20 Years Of Darkness",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "mystic-prohecy__in-metal",
+   "artist": "Mystic Prohecy",
+   "title": "In Metal",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "parade__catchphrase",
+   "artist": "Parade",
+   "title": "Catchphrase",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "paul-simon__quiet-celebration-concert-dvd",
+   "artist": "Paul Simon",
+   "title": "Quiet Celebration Concert (DVD)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "paul-simon__quiet-celebration-concert-bluray",
+   "artist": "Paul Simon",
+   "title": "Quiet Celebration Concert (BluRay)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "rolling-stones__foreign-tongues-loose-lips",
+   "artist": "Rolling Stones",
+   "title": "Foreign Tongues, Loose Lips",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "rosalia__motomami-deluxe-edition-reedice-alternative-artwork",
+   "artist": "Rosalía",
+   "title": "Motomami + (Deluxe Edition, Reedice, Alternative Artwork)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "the-darkness__crock-of-hits",
+   "artist": "The Darkness",
+   "title": "Crock Of Hits",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "tomora__celebration",
+   "artist": "Tomora",
+   "title": "Celebration",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "tyketto__closer-to-the-sun-deluxe",
+   "artist": "Tyketto",
+   "title": "Closer To The Sun (Deluxe)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "disgrace__searcher-ride-dark-horse",
+   "artist": "Disgrace",
+   "title": "Searcher Ride Dark Horse",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "foodman__hebi",
+   "artist": "Foodman",
+   "title": "Hebi",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "jyt__just-your-type",
+   "artist": "JYT",
+   "title": "Just Your Type",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "stray-kids__suiatsu",
+   "artist": "Stray Kids",
+   "title": "Suiatsu",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "wendy__gleam-hour",
+   "artist": "Wendy",
+   "title": "Gleam Hour",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "billy-bragg__brewing-up-with-billy-bragg",
+   "artist": "Billy Bragg",
+   "title": "Brewing Up With Billy Bragg",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "billy-bragg__talking-with-the-taxman-about-poetry",
+   "artist": "Billy Bragg",
+   "title": "Talking With The Taxman About Poetry",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "billy-bragg__workersplaytime",
+   "artist": "Billy Bragg",
+   "title": "Workersplaytime",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "frank-black__teenager-of-the-year",
+   "artist": "Frank Black",
+   "title": "Teenager Of The Year",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "jay-z__the-blueprint-3",
+   "artist": "Jay-Z",
+   "title": "The Blueprint 3",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "kylie-minogue__kylie-christmas",
+   "artist": "Kylie Minogue",
+   "title": "Kylie Christmas",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "opeth__deliverance",
+   "artist": "Opeth",
+   "title": "Deliverance",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "therapy__high-anxiety",
+   "artist": "Therapy?",
+   "title": "High Anxiety",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "tony-hadley__the-christmas-album",
+   "artist": "Tony Hadley",
+   "title": "The Christmas Album",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "will-young__from-now-on",
+   "artist": "Will Young",
+   "title": "From Now On",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "neco-neco__kapela-plna-sexy-majonezy",
+   "artist": "něco něco",
+   "title": "kapela plná sexy majonézy",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "gufrau__posledni-boyband-show",
+   "artist": "Gufrau",
+   "title": "Poslední BOYBAND show",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  }
+ ]
+}
