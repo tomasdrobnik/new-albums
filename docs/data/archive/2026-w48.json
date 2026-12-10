@@ -1,0 +1,383 @@
+{
+ "week": 48,
+ "year": 2026,
+ "source_url": "https://musicserver.cz/clanek/80461/nove-desky-48-2026-od-slayyyter-pres-ivana-hlase-po-2-chainze",
+ "published": null,
+ "release_note": "V pátek 4. prosince vyšly tyto nové tituly:",
+ "fetched_at": "2026-12-10T05:50:51+00:00",
+ "albums": [
+  {
+   "id": "slayyyter__wor-t-man-in-america",
+   "artist": "Slayyyter",
+   "title": "Wor$t Man In America",
+   "kind": "main",
+   "tags": [
+    "pop",
+    "taneční pop",
+    "techno",
+    "nu-metal"
+   ],
+   "tags_raw": "pop / taneční pop / techno / nu-metal"
+  },
+  {
+   "id": "ivan-hlas-a-navi-papaya__stmiva-se-k-ranu",
+   "artist": "Ivan Hlas a Navi Papaya",
+   "title": "Stmívá se k ránu",
+   "kind": "main",
+   "tags": [
+    "folk-rock"
+   ],
+   "tags_raw": "folk-rock"
+  },
+  {
+   "id": "2-chainz-statik-selektah__playaz-only-live-once",
+   "artist": "2 Chainz & Statik Selektah",
+   "title": "Playaz Only Live Once",
+   "kind": "main",
+   "tags": [
+    "hip hop",
+    "r'n'b",
+    "nu-jazz"
+   ],
+   "tags_raw": "hip hop / r'n'b / nu-jazz"
+  },
+  {
+   "id": "faustovy-hracky__vlci-a-prasatas",
+   "artist": "Faustovy Hračky",
+   "title": "Vlci a prasatas",
+   "kind": "main",
+   "tags": [
+    "rock",
+    "hard rock"
+   ],
+   "tags_raw": "rock / hard rock"
+  },
+  {
+   "id": "forrest-frank__the-jesus-generation",
+   "artist": "Forrest Frank",
+   "title": "The Jesus Generation",
+   "kind": "main",
+   "tags": [
+    "křesťanský pop",
+    "křesťanský hip hop"
+   ],
+   "tags_raw": "křesťanský pop / křesťanský hip hop"
+  },
+  {
+   "id": "king-gizzard-the-lizard-wizard__entropy",
+   "artist": "King Gizzard & The Lizard Wizard",
+   "title": "Entropy",
+   "kind": "main",
+   "tags": [
+    "experimentální elektronika"
+   ],
+   "tags_raw": "experimentální elektronika"
+  },
+  {
+   "id": "don-toliver__nitrous",
+   "artist": "Don Toliver",
+   "title": "Nitrous",
+   "kind": "main",
+   "tags": [
+    "alternativní hip hop",
+    "trap",
+    "pop"
+   ],
+   "tags_raw": "alternativní hip hop / trap / pop"
+  },
+  {
+   "id": "alan-jackson__the-last-show-one-more-for-the-road-the-finale",
+   "artist": "Alan Jackson",
+   "title": "The Last Show: One More For The Road - The Finale",
+   "kind": "main",
+   "tags": [
+    "country"
+   ],
+   "tags_raw": "country"
+  },
+  {
+   "id": "tomas-netopil-silentium-ensemble__silentium",
+   "artist": "Tomáš Netopil, Silentium! Ensemble",
+   "title": "Silentium!",
+   "kind": "main",
+   "tags": [
+    "classical"
+   ],
+   "tags_raw": "klasická hudba"
+  },
+  {
+   "id": "soak__decembers",
+   "artist": "SOAK",
+   "title": "Decembers",
+   "kind": "main",
+   "tags": [
+    "indie folk"
+   ],
+   "tags_raw": "indie folk"
+  },
+  {
+   "id": "50-50__memories-linger",
+   "artist": "50/50",
+   "title": "Memories Linger",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "animals__boom-boom-box-8cd-dvd",
+   "artist": "Animals",
+   "title": "Boom Boom (Box 8CD + DVD)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "bruce-springsteen-the-e-street-band__live-at-tower-theater-philly-1975",
+   "artist": "Bruce Springsteen & The E Street Band",
+   "title": "Live At Tower Theater, Philly 1975",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "denzel-curry-kenneth-blume__ii",
+   "artist": "Denzel Curry & Kenneth Blume",
+   "title": "II",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "dirty-fences__off-the-rockers",
+   "artist": "Dirty Fences",
+   "title": "Off The Rockers",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "isobel__scarlet",
+   "artist": "Isobel",
+   "title": "Scarlet",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "jumpy__jumpy-lives",
+   "artist": "Jumpy",
+   "title": "Jumpy Lives",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "margo-price__midwest-farmer-s-daughter-10th-anniversary-edition",
+   "artist": "Margo Price",
+   "title": "Midwest Farmer’s Daughter (10th Anniversary Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "nowhere-else-to-be__nowhere-else-to-be",
+   "artist": "Nowhere Else To Be",
+   "title": "Nowhere Else To Be",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "restless-pines__restless-pines",
+   "artist": "Restless Pines",
+   "title": "Restless Pines",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "rockie-rode__babylon",
+   "artist": "Rockie Rode",
+   "title": "Babylon",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "ruzni__familiar-strangers-vol-1-is-this-it",
+   "artist": "Různí",
+   "title": "Familiar Strangers Vol. 1: Is This It",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "ruzni__keep-pressing-on-25-years-of-dualtone",
+   "artist": "Různí",
+   "title": "Keep Pressing On: 25 Years Of Dualtone",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "skid-rowe__40-years-the-best-of-skid-row",
+   "artist": "Skid Rowe",
+   "title": "40 Years: The Best Of Skid Row",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "sky-katz__we-haven-t-touched-the-stars-yet",
+   "artist": "Sky Katz",
+   "title": "We Haven’t Touched The Stars Yet",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "telex__maxi",
+   "artist": "Telex",
+   "title": "Maxi",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "tomoya-ohtani-sega-sound-team-sonic-the-hedgehog__sonic-the-hedgehog-dj-style-mosaic",
+   "artist": "Tomoya Ohtani, Sega Sound Team & Sonic The Hedgehog",
+   "title": "Sonic The Hedgehog DJ Style “Mosaic”",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "wham__10-days-in-china",
+   "artist": "Wham!",
+   "title": "10 Days In China",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "cleo-reed__is-this-how-empires-die",
+   "artist": "Cleo Reed",
+   "title": "Is This How Empires Die?",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "dinamarca-emmi__si-no",
+   "artist": "Dinamarca & Emmi",
+   "title": "Si No",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "glom__bread",
+   "artist": "Glom",
+   "title": "Bread",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "the-healing-power-of-horses__872",
+   "artist": "The Healing Power Of Horses",
+   "title": "872",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "anna-domino__east-and-west",
+   "artist": "Anna Domino",
+   "title": "East And West",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "duffy__rockferry",
+   "artist": "Duffy",
+   "title": "Rockferry",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "iron-maiden__somewhere-in-time",
+   "artist": "Iron Maiden",
+   "title": "Somewhere In Time",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "queen__a-day-at-the-races",
+   "artist": "Queen",
+   "title": "A Day At The Races",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "queen__a-kind-of-magic",
+   "artist": "Queen",
+   "title": "A Kind Of Magic",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "queen__innuendo",
+   "artist": "Queen",
+   "title": "Innuendo",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "queen__sheer-heart-attack",
+   "artist": "Queen",
+   "title": "Sheer Heart Attack",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "ufo__mechanix",
+   "artist": "UFO",
+   "title": "Mechanix",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "neco-neco__kapela-plna-sexy-majonezy",
+   "artist": "něco něco",
+   "title": "kapela plná sexy majonézy",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "milos-meier__k-bronzovemu-slaviku-nam-chybelo-454-hlasu-fanousci-dymytry-za-nas-bojuji-a-my-si-toho-moc-vazime",
+   "artist": "Miloš Meier",
+   "title": "K bronzovému slavíku nám chybělo 454 hlasů. Fanoušci Dymytry za nás bojují a my si toho moc vážíme",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "churaq-cyril__release-show",
+   "artist": "Churaq Cyril",
+   "title": "Release Show",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  }
+ ]
+}
