@@ -495,7 +495,14 @@
    "title": "Superstar",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "aerya__so-they-could-see-her-bleed",
@@ -503,7 +510,14 @@
    "title": "So They Could See Her Bleed",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "always-you__against-the-world",
@@ -511,7 +525,24 @@
    "title": "Against The World",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "amy-grant__tennessee-christmas-10th-anniversary-edition",
@@ -519,7 +550,14 @@
    "title": "Tennessee Christmas: 10th Anniversary Edition",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "anna-butterss-john-raymond-ben-lumsdaine__beginningless",
@@ -527,7 +565,23 @@
    "title": "Beginningless",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "armin-van-buuren__a-state-of-trance-25-years-selected-highlights",
@@ -535,7 +589,25 @@
    "title": "A State Of Trance 25 Years - Selected Highlights",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "trance",
+    "dance"
+   ],
+   "web_src": {
+    "deezer": [
+     "dance",
+     "trance"
+    ],
+    "itunes": [
+     "trance"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bailey-spinn__death-devotion",
@@ -543,7 +615,25 @@
    "title": "Death & Devotion",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hard rock",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock",
+     "hard rock"
+    ],
+    "itunes": [
+     "hard rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "belly-gang-kushington__good-dope-sell-itself",
@@ -551,7 +641,24 @@
    "title": "Good Dope Sell Itself",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop",
+    "rap"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ],
+    "itunes": [
+     "rap"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "benjamin-alard__johann-sebastian-bach-the-complete-works-for-keyboard-vol-12",
@@ -559,7 +666,14 @@
    "title": "Johann Sebastian Bach : The Complete Works For Keyboard Vol. 12",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "blackhaine__saints-in-the-wethouse",
@@ -567,7 +681,20 @@
    "title": "Saints In The Wethouse",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "clipping__splendor-misery-anniversary-x",
@@ -575,7 +702,20 @@
    "title": "Splendor & Misery (Anniversary X)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "crate__crate",
@@ -583,7 +723,26 @@
    "title": "Crate",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "hip hop",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cro-mags__the-age-of-quarrel-40-years-of-quarrel",
@@ -591,7 +750,14 @@
    "title": "The Age Of Quarrel: 40 Years Of Quarrel",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "danny-brown__atrocity-exhibition-10th-anniversary-edition",
@@ -599,7 +765,14 @@
    "title": "Atrocity Exhibition (10th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "def-leppard__the-cd-collection-volume-4",
@@ -607,7 +780,14 @@
    "title": "The CD Collection: Volume 4",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "e-lundquist__chasing-my-reflections",
@@ -615,7 +795,24 @@
    "title": "Chasing My Reflections",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ],
+    "itunes": [
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ellisar__god-forbid",
@@ -623,7 +820,22 @@
    "title": "God Forbid.",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "emma-ogier__fly-1111",
@@ -631,7 +843,20 @@
    "title": "Fly 1111",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "font__american-bully-xl",
@@ -639,7 +864,22 @@
    "title": "American Bully Xl",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "francesco-corti__georg-friedrich-handel-giulio-cesare-in-egitto",
@@ -647,7 +887,14 @@
    "title": "Georg Friedrich Händel : Giulio Cesare In Egitto",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gayle__observing-chaos",
@@ -655,7 +902,20 @@
    "title": "Observing Chaos",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hanoi-rocks__the-complete-collection-1981-1984",
@@ -663,7 +923,14 @@
    "title": "The Complete Collection 1981-1984",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hans-williams__songs-for-the-neighbors",
@@ -671,7 +938,23 @@
    "title": "Songs For The Neighbors",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "folk"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk"
+    ],
+    "itunes": [
+     "folk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "holly-humberstone__cruel-world-so-it-ends",
@@ -679,7 +962,23 @@
    "title": "Cruel World… So It Ends",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "howlin-rain__watermelon",
@@ -687,7 +986,27 @@
    "title": "Watermelon",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock",
+    "indie rock",
+    "rock pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock",
+     "indie rock",
+     "rock pop"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "chastity__i-built-this-prison-myself",
@@ -695,7 +1014,26 @@
    "title": "I Built This Prison Myself",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "punk",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "punk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "internet-girl__yes",
@@ -703,7 +1041,24 @@
    "title": "Yes",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop",
+    "alternative",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "hip hop",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "j-bernardt__wild-swim",
@@ -711,7 +1066,23 @@
    "title": "Wild Swim",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kalia-vandever-dave-harrington__evergreen",
@@ -719,7 +1090,23 @@
    "title": "Evergreen",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "keyvitup__na-gari",
@@ -727,7 +1114,14 @@
    "title": "Na-Gari",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kim-deal__live-at-the-barbican",
@@ -735,7 +1129,27 @@
    "title": "Live At The Barbican",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lilsam336__sam-wockhardt",
@@ -743,7 +1157,14 @@
    "title": "Sam Wockhardt",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "los-bitchos__los-bitchos-friends-vol-1",
@@ -751,7 +1172,23 @@
    "title": "Los Bitchos & Friends Vol 1",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "louis-armstrong__highland-park",
@@ -759,7 +1196,14 @@
    "title": "Highland Park",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "madonna__evita-royalty-ost",
@@ -767,7 +1211,14 @@
    "title": "Evita (Royalty Ost)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "martina-partlova__nikdy-nebylo-lip",
@@ -775,7 +1226,23 @@
    "title": "Nikdy nebylo líp",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "miranda-lambert__songline",
@@ -783,7 +1250,14 @@
    "title": "Songline",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "muna__dancing-on-the-wall-deluxe-edition",
@@ -791,7 +1265,20 @@
    "title": "Dancing On The Wall (Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "nervochaos__chaosmongers",
@@ -799,7 +1286,26 @@
    "title": "Chaosmongers",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "death metal",
+    "black metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "death metal",
+     "black metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "peggy__once-upon-a-time",
@@ -807,7 +1313,23 @@
    "title": "Once Upon A Time",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "personal-trainer__the-october-tapes",
@@ -815,7 +1337,14 @@
    "title": "The October Tapes",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "puma-blue__croak-deluxe",
@@ -823,7 +1352,23 @@
    "title": "Croak Deluxe",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "quinquis__scenes-d-interieur",
@@ -831,7 +1376,24 @@
    "title": "Scenes D’intérieur",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soundtrack",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "soundtrack"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "raffi__singable-songs-for-the-very-young-50th-anniversary-edition",
@@ -839,7 +1401,14 @@
    "title": "Singable Songs For The Very Young (50th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "shane-macgowan__20th-century-paddy-the-songs-of-shane-macgowan",
@@ -847,7 +1416,25 @@
    "title": "20th Century Paddy - The Songs Of Shane Macgowan",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie folk",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "indie pop",
+     "indie folk",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sheku-kanneh-mason__hope-in-shadow",
@@ -855,7 +1442,23 @@
    "title": "Hope In Shadow",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "classical"
+   ],
+   "web_src": {
+    "deezer": [
+     "classical"
+    ],
+    "itunes": [
+     "classical"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "talking-heads__fear-of-music-super-deluxe-edition",
@@ -863,7 +1466,25 @@
    "title": "Fear Of Music (Super Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tami-hart__tami-hart",
@@ -871,7 +1492,24 @@
    "title": "Tami Hart",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-band-camino__live-in-memphis",
@@ -879,7 +1517,20 @@
    "title": "Live In Memphis",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-behemoth-collective-michael-abels-emily-bear-lukas-frank-michael-giacchino-james-newton-howard-henry-jackman-nami-melumad-brandon-roberts-and-alan-silvestri__behemoth-original-motion-picture-soundtrack",
@@ -887,7 +1538,14 @@
    "title": "Behemoth! Original Motion Picture Soundtrack",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-body-and-cel-genesis__whole-wide-world",
@@ -895,7 +1553,34 @@
    "title": "Whole Wide World",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "alternative",
+    "digital hardcore"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "metal"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "digital hardcore",
+     "experimental",
+     "experimental electronic",
+     "industrial",
+     "industrial techno",
+     "metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-flaming-lips__at-war-with-the-mystics-20th-anniversary-edition",
@@ -903,7 +1588,20 @@
    "title": "At War With The Mystics (20th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tracy-bonham__lift",
@@ -911,7 +1609,25 @@
    "title": "Lift",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "andrew-mcmahon__strings-attached-vol-ii-something-corporate-years",
@@ -919,7 +1635,22 @@
    "title": "Strings Attached Vol. II (Something Corporate Years)",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "classical",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "classical",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ateez__golden-hour-part-6",
@@ -927,7 +1658,27 @@
    "title": "Golden Hour : Part.6",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "k-pop",
+    "asian"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ],
+    "musicbrainz": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "daniela-lalita__tac-tac",
@@ -935,7 +1686,20 @@
    "title": "Tac Tac",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "latin"
+   ],
+   "web_src": {
+    "deezer": [
+     "latin"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "chaeryeong__lovesick",
@@ -943,7 +1707,24 @@
    "title": "Lovesick",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lngshot__s-w-i-s-h",
@@ -951,7 +1732,31 @@
    "title": "S.w.i.s.h.",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop",
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ],
+    "musicbrainz": [
+     "dance",
+     "hip hop",
+     "r&b",
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "orca__shed",
@@ -959,7 +1764,25 @@
    "title": "Shed",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "silt__brain-like-a-silent-hill",
@@ -967,7 +1790,25 @@
    "title": "Brain Like A Silent Hill",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gojira__magma",

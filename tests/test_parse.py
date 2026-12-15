@@ -3,6 +3,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scraper"))
 import scrape  # noqa: E402
+import webtags  # noqa: E402
 
 URL = "https://musicserver.cz/clanek/79858/nove-desky-38-2026-od-lenny-pres-linkin-park-po-tilla-lindemanna/"
 
@@ -73,6 +74,37 @@ def test_parse():
     assert all(a["tags"] == [] for a in d["albums"] if a["kind"] != "main")
 
 
+def test_webtags():
+    w = webtags
+    # confirmed match only: same title, same (first) artist
+    assert w.artist_ok("Denzel Curry & Kenneth Blume", "Denzel Curry")
+    assert w.artist_ok("Různí", "Various Artists")
+    assert not w.artist_ok("Isobel", "Isobel Campbell")
+    assert not w.artist_ok("Ana", "Ana Moura")  # too short to trust a first-name match
+    assert w.title_ok("Midwest Farmer’s Daughter (10th Anniversary Edition)", "Midwest Farmer's Daughter")
+    assert w.title_ok("Si No", "Si No - EP")
+    assert not w.title_ok("Scarlet", "Scarlet Fever")
+    assert w.canon("Rap/Hip Hop") == ["hip hop"] and w.canon("Electro") == ["electronic"]
+    assert w.canon("Indie Rock") == ["indie rock"]
+
+    # merge all sources, rank by agreement then specific before generic, max 3
+    fake = {
+        "deezer": ["Alternative", "Indie Rock", "Pop"],
+        "itunes": ["Indie Rock"],
+        "musicbrainz": ["dream pop", "shoegaze"],
+    }
+    saved = w.SOURCES
+    w.SOURCES = tuple((n, (lambda a, t, n=n: fake[n])) for n in fake)
+    try:
+        tags, src, answered = w.lookup("X", "Y")
+    finally:
+        w.SOURCES = saved
+    assert tags == ["indie rock", "dream pop", "shoegaze"], tags
+    assert set(src) == {"deezer", "itunes", "musicbrainz"} and len(answered) == 3
+    assert w.canon("Christmas: Pop") == ["christmas", "pop"]
+
+
 if __name__ == "__main__":
     test_parse()
+    test_webtags()
     print("ok")

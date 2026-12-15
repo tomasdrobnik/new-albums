@@ -316,7 +316,30 @@
    "title": "Girls And Boys",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative rock",
+    "indie pop",
+    "power pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "alternative rock",
+     "indie pop",
+     "power pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ak-the-menace__rockout-2",
@@ -324,7 +347,23 @@
    "title": "Rockout 2",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ],
+    "itunes": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cold-war-kids__robbers-cowards-complete-cowards-20th-anniversary-edition",
@@ -332,7 +371,23 @@
    "title": "Robbers & Cowards / Complete Cowards (20th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cove-grove__the-shadow",
@@ -340,7 +395,24 @@
    "title": "The Shadow",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "folk",
+    "singer-songwriter"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk"
+    ],
+    "itunes": [
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dire-straits__on-every-street-bluray",
@@ -348,7 +420,20 @@
    "title": "On Every Street (BluRay)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "disgusting-sisters__skin-blisters",
@@ -356,7 +441,20 @@
    "title": "Skin & Blisters",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "eliza-edens__death-drive",
@@ -364,7 +462,25 @@
    "title": "Death Drive",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "elke__big-mike",
@@ -372,7 +488,23 @@
    "title": "Big Mike",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "felicia__popstar",
@@ -380,7 +512,22 @@
    "title": "Popstar",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "dance",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "dance",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "foreigner__head-games-super-deluxe-edition",
@@ -388,7 +535,20 @@
    "title": "Head Games (Super Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "heathers__awesome",
@@ -396,7 +556,20 @@
    "title": "Awesome",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "helluva-boss__helluva-boss-season-three-part-1-original-soundtrack",
@@ -404,7 +577,23 @@
    "title": "Helluva Boss: Season Three, Part 1 (Original Soundtrack)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soundtrack"
+   ],
+   "web_src": {
+    "deezer": [
+     "soundtrack"
+    ],
+    "itunes": [
+     "soundtrack"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "iris__the-onyx-colony",
@@ -412,7 +601,14 @@
    "title": "The Onyx Colony",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jeff-dewsnup__the-haunting-of-cove-grove",
@@ -420,7 +616,24 @@
    "title": "The Haunting Of Cove Grove",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "john-errol__damage",
@@ -428,7 +641,20 @@
    "title": "Damage",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kaitlin-butts__hello-honky-tonk",
@@ -436,7 +662,23 @@
    "title": "Hello, Honky Tonk",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "country"
+   ],
+   "web_src": {
+    "deezer": [
+     "country"
+    ],
+    "itunes": [
+     "country"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lowly__softly",
@@ -444,7 +686,14 @@
    "title": "Softly",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ludovico-einaudi__the-summer-portraits-live",
@@ -452,7 +701,24 @@
    "title": "The Summer Portraits Live",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "classical",
+    "classical crossover"
+   ],
+   "web_src": {
+    "deezer": [
+     "classical"
+    ],
+    "itunes": [
+     "classical crossover"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mariah-carey__glitter-25th-anniversary-edition",
@@ -460,7 +726,20 @@
    "title": "Glitter (25th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "marie-rottrova__reka-lasky-to-nejlepsi-4cd-supraphon",
@@ -468,7 +747,14 @@
    "title": "Řeka lásky / To nejlepší (4CD) (Supraphon)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "motley-crue__too-fast-for-love-45th-anniversary-collection",
@@ -476,7 +762,20 @@
    "title": "Too Fast For Love (45th Anniversary Collection)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "nick-rubio__late-night-swim",
@@ -484,7 +783,14 @@
    "title": "Late Night Swim",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "one-ok-rock__one-ok-rock-a-decade-of-greatest-hits",
@@ -492,7 +798,14 @@
    "title": "One Ok Rock: A Decade Of Greatest Hits",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "pierre-genisson__carl-maria-von-weber-weber-the-clarinet-complete-works",
@@ -500,7 +813,14 @@
    "title": "Carl Maria Von Weber : Weber & The Clarinet Complete Works",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "piss__you-made-me-skin-on-linen",
@@ -508,7 +828,22 @@
    "title": "You Made Me / Skin On Linen",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "presley-regier__sensitive-to-the-room-sensitive-to-the-sound",
@@ -516,7 +851,25 @@
    "title": "Sensitive To The Room, Sensitive To The Sound",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "radio-free-alice__what-s-in-between",
@@ -524,7 +877,27 @@
    "title": "What's In Between",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock",
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rev3rent__she-let-the-world-run-rampant",
@@ -532,7 +905,24 @@
    "title": "She Let The World Run Rampant",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "deathcore"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "musicbrainz": [
+     "deathcore"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rip-magic__1-2-3",
@@ -540,7 +930,20 @@
    "title": "1,2,3",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ross-simonini__themes-vol-1-2",
@@ -548,7 +951,27 @@
    "title": "Themes Vol. 1 & 2",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sacrator__the-ones-we-follow",
@@ -556,7 +979,14 @@
    "title": "The Ones We Follow",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sam-burton__fairweather-friend",
@@ -564,7 +994,24 @@
    "title": "Fairweather Friend",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "folk",
+    "alternative folk"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk"
+    ],
+    "itunes": [
+     "alternative folk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sarah-meth__something-shameful",
@@ -572,7 +1019,22 @@
    "title": "Something Shameful",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "satanic-planet__dead-deities",
@@ -580,7 +1042,20 @@
    "title": "Dead Deities",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "skinshape__chapman-s-pool",
@@ -588,7 +1063,29 @@
    "title": "Chapman’s Pool",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "psychedelic pop",
+    "psychedelic soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "psychedelic pop",
+     "psychedelic soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sleep__hempispheres-physical-release",
@@ -596,7 +1093,14 @@
    "title": "Hempispheres (Physical Release)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "so-soon__everything-matters-nothing-matters",
@@ -604,7 +1108,25 @@
    "title": "Everything Matters, Nothing Matters",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "soft-machine__slightly-all-the-time-recordings-1970-1974",
@@ -612,7 +1134,14 @@
    "title": "Slightly All The Time Recordings 1970-1974",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sparks__music-that-you-can-dance-to-40th-anniversary-deluxe-edition",
@@ -620,7 +1149,25 @@
    "title": "Music That You Can Dance To (40th Anniversary Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic",
+     "pop"
+    ],
+    "itunes": [
+     "electronic"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "stella-lefty__long-way-home",
@@ -628,7 +1175,25 @@
    "title": "Long Way Home",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "country",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "country",
+     "pop"
+    ],
+    "itunes": [
+     "country"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "stephen-steinbrink__in-a-split-mirror",
@@ -636,7 +1201,25 @@
    "title": "In A Split Mirror",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-kilans__could-you-keep-it-dark",
@@ -644,7 +1227,23 @@
    "title": "Could You Keep It Dark?",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-rescues__the-lost-boys-soundtrack",
@@ -652,7 +1251,14 @@
    "title": "The Lost Boys (soundtrack)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tommy-oeffling__neighbors",
@@ -660,7 +1266,24 @@
    "title": "Neighbors",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "vasily-petrenko__richard-strauss-an-alpine-symphony",
@@ -668,7 +1291,14 @@
    "title": "Richard Strauss : An Alpine Symphony",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "why__oh-golly-yes-lord",
@@ -676,7 +1306,25 @@
    "title": "Oh Golly / Yes Lord",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock",
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "young-gods__we-are-all-young-gods-live-at-fri-son-19-12-2025",
@@ -684,7 +1332,14 @@
    "title": "We Are All Young Gods (Live At Fri-Son 19.12.2025)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "yr-knives__begin-yr-singing",
@@ -692,7 +1347,25 @@
    "title": "Begin Yr Singing",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "aaron-frazer__corners",
@@ -700,7 +1373,20 @@
    "title": "Corners",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soul"
+   ],
+   "web_src": {
+    "itunes": [
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "claire-leslie__who-s-that-girl",
@@ -708,7 +1394,20 @@
    "title": "Who's That Girl?",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "christian"
+   ],
+   "web_src": {
+    "itunes": [
+     "christian"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "horsegiirl__hardcore-healing",
@@ -716,7 +1415,24 @@
    "title": "Hardcore Healing",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic",
+    "dance",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic",
+     "dance",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jahson-paynter__hold-me-don-t-hold-back",
@@ -724,7 +1440,20 @@
    "title": "Hold Me, Don’t Hold Back!",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jennie__fallen-angel-fyzicke-vydani",
@@ -732,7 +1461,22 @@
    "title": "Fallen Angel (Fyzické vydání)",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "maiya-blaney__mary-bed",
@@ -740,7 +1484,23 @@
    "title": "Mary Bed",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mollie-elizabeth__people-pleaser",
@@ -748,7 +1508,23 @@
    "title": "People Pleaser",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "xlov__i",
@@ -756,7 +1532,26 @@
    "title": "I=!",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian",
+     "pop"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "aphex-twin__drukqs",

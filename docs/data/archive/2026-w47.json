@@ -154,7 +154,14 @@
    "title": "Coffret (4CD)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bill-withers__bill-withers-in-concert-live-at-the-bbc",
@@ -162,7 +169,14 @@
    "title": "Bill Withers In Concert Live At The Bbc",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bluestaeb__do-me-wrong-mixtape",
@@ -170,7 +184,27 @@
    "title": "Do Me Wrong (Mixtape)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "hip hop",
+    "soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop",
+     "r&b"
+    ],
+    "itunes": [
+     "r&b",
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cliff-richard__number-ones",
@@ -178,7 +212,14 @@
    "title": "Number Ones",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cliff-richard__number-ones-exclusive",
@@ -186,7 +227,14 @@
    "title": "Number Ones Exclusive",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "daniel-pemberton__project-hail-mary",
@@ -194,7 +242,27 @@
    "title": "Project Hail Mary",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soundtrack",
+    "cinematic classical"
+   ],
+   "web_src": {
+    "deezer": [
+     "soundtrack"
+    ],
+    "itunes": [
+     "soundtrack"
+    ],
+    "musicbrainz": [
+     "cinematic classical"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gentle-giant__front-row-center-us-dates-1975-1980",
@@ -202,7 +270,14 @@
    "title": "Front Row Center (Us Dates 1975 - 1980)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kirk-ki__tre-day-baby-boy",
@@ -210,7 +285,14 @@
    "title": "Tre Day / Baby Boy",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kylie-minogue__fever-25th-anniversary-edition",
@@ -218,7 +300,20 @@
    "title": "Fever (25th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mono-inc__20-years-of-darkness",
@@ -226,7 +321,26 @@
    "title": "20 Years Of Darkness",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hard rock",
+    "goth rock",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock",
+     "hard rock"
+    ],
+    "itunes": [
+     "goth rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mystic-prohecy__in-metal",
@@ -234,7 +348,14 @@
    "title": "In Metal",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "parade__catchphrase",
@@ -242,7 +363,26 @@
    "title": "Catchphrase",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "adult alternative",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "adult alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "paul-simon__quiet-celebration-concert-dvd",
@@ -250,7 +390,14 @@
    "title": "Quiet Celebration Concert (DVD)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "paul-simon__quiet-celebration-concert-bluray",
@@ -258,7 +405,14 @@
    "title": "Quiet Celebration Concert (BluRay)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rolling-stones__foreign-tongues-loose-lips",
@@ -266,7 +420,14 @@
    "title": "Foreign Tongues, Loose Lips",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rosalia__motomami-deluxe-edition-reedice-alternative-artwork",
@@ -274,7 +435,14 @@
    "title": "Motomami + (Deluxe Edition, Reedice, Alternative Artwork)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-darkness__crock-of-hits",
@@ -282,7 +450,20 @@
    "title": "Crock Of Hits",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tomora__celebration",
@@ -290,7 +471,23 @@
    "title": "Celebration",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic"
+    ],
+    "itunes": [
+     "electronic"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tyketto__closer-to-the-sun-deluxe",
@@ -298,7 +495,23 @@
    "title": "Closer To The Sun (Deluxe)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "disgrace__searcher-ride-dark-horse",
@@ -306,7 +519,25 @@
    "title": "Searcher Ride Dark Horse",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "foodman__hebi",
@@ -314,7 +545,20 @@
    "title": "Hebi",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "breakbeat"
+   ],
+   "web_src": {
+    "itunes": [
+     "breakbeat"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jyt__just-your-type",
@@ -322,7 +566,23 @@
    "title": "Just Your Type",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "stray-kids__suiatsu",
@@ -330,7 +590,24 @@
    "title": "Suiatsu",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "wendy__gleam-hour",
@@ -338,7 +615,25 @@
    "title": "Gleam Hour",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ],
+    "itunes": [
+     "r&b",
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "billy-bragg__brewing-up-with-billy-bragg",

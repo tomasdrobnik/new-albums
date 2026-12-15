@@ -10,6 +10,7 @@
 | ID   | Topic | Status | Summary (15 words max) |
 |------|-------|--------|------------------------|
 | P001 | Architecture & Spotify setup | Active | Scraper, Action, SMTP email, Pages checklist, Spotify PKCE config, local folder, gotchas |
+| P002 | Web genre tags (also/EP) | Active | Deezer, iTunes, MusicBrainz confirmed-match genres, max 3, dashed chips, backfill command |
 
 ---
 
@@ -18,6 +19,7 @@
 | If searching for... | Check doc... |
 |---------------------|--------------|
 | scraper, musicserver, tags, GitHub Action, Pages, Spotify, PKCE, client ID, playlist | P001 |
+| web tags, genres, Deezer, iTunes, Apple Music, MusicBrainz, also released, EP, backfill | P002 |
 
 ---
 
@@ -31,8 +33,8 @@
 
 ## Quick Stats
 
-- **Entries:** 1 / 50 max
-- **Last updated:** 2026-11-03
+- **Entries:** 2 / 50 max
+- **Last updated:** 2026-12-15
 
 ---
 

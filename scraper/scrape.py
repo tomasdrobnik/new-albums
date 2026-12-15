@@ -9,6 +9,7 @@ Usage:
   python scraper/scrape.py --url <article> # parse a specific article
   python scraper/scrape.py --dry-run ...   # print summary, write nothing
   python scraper/scrape.py --html file.html --url <article>  # parse a saved file
+  python scraper/scrape.py --no-web-tags   # skip genre lookup for also/EP items (see webtags.py)
 """
 import argparse
 import json
@@ -265,18 +266,21 @@ def write_outputs(data: dict) -> Path:
     )
     index = {"updated": data["fetched_at"], "weeks": weeks}
     (DATA / "index.json").write_text(json.dumps(index, indent=1), encoding="utf-8")
+    write_catalogue()
+    return path
 
-    # tag catalogue across all weeks, for tag suggestions in the UI
+
+def write_catalogue() -> None:
+    """Tag catalogue across all weeks (article tags + web tags), for tag suggestions in the UI."""
     counts: dict[str, int] = {}
-    for w in weeks:
-        for a in json.loads((DATA / "archive" / w).read_text(encoding="utf-8"))["albums"]:
-            for t in a["tags"]:
+    for w in sorted((DATA / "archive").glob("*.json")):
+        for a in json.loads(w.read_text(encoding="utf-8"))["albums"]:
+            for t in a["tags"] + a.get("web_tags", []):
                 counts[t] = counts.get(t, 0) + 1
     (DATA / "tags.json").write_text(
         json.dumps(dict(sorted(counts.items(), key=lambda kv: -kv[1])), ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
-    return path
 
 
 def main():
@@ -285,6 +289,7 @@ def main():
     ap.add_argument("--html", help="parse this saved HTML file instead of downloading")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true", help="overwrite an existing week")
+    ap.add_argument("--no-web-tags", action="store_true", help="skip the Deezer/iTunes/MusicBrainz genre lookup")
     args = ap.parse_args()
 
     url = args.url or find_latest_article()
@@ -311,6 +316,12 @@ def main():
         for a in data["albums"][:8]:
             print(" ", a["kind"], "|", a["artist"], "-", a["title"], "|", a["tags"])
         return
+    if not args.no_web_tags:
+        import webtags
+
+        print("web tags for also/EP items (Deezer, iTunes, MusicBrainz):")
+        n = webtags.enrich(data)
+        print(f"  -> found for {n} items")
     print("wrote", write_outputs(data))
 
 

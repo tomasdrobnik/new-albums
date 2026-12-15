@@ -1,7 +1,7 @@
 # new-albums architecture and Spotify setup
 
 **ID:** P001
-**Last updated:** 2026-11-03
+**Last updated:** 2026-11-05
 **Status:** Active
 
 ---
@@ -54,6 +54,8 @@ Weekly pipeline: musicserver.cz "Nové desky" article → JSON → static checkl
 
 ## History
 
+- 2026-11-05: First automatic run (week 43) checked: OK — run 41915503575 (schedule) stored 2026-w43 (93 albums), email sent (login form 1), page URL 200, no fallback issue needed
+- 2026-11-03: Scheduled one-time task `new-albums-week43-check` (Thu 2026-11-05 09:00 CET) to verify first automatic run (week 43 + email)
 - 2026-11-03: Local project moved from session scratch folder → `~/GitHub/NewAlbum_robot` (.git and .claude copied by hand; app copy skipped dot-folders)
 - 2026-11-03: SMTP email verified working (run 41619889844)
 - 2026-11-03: Notification switched from GitHub issue to SMTP email (issue link not direct); issue kept as fallback

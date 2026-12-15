@@ -278,7 +278,14 @@
    "title": "All Dreams Are Possible",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ashe__the-girl-of-your-dreams",
@@ -286,7 +293,20 @@
    "title": "The Girl Of Your Dreams",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bad-brains__are-you-ready-the-first-studio-recordings-inner-ear",
@@ -294,7 +314,14 @@
    "title": "Are You Ready: The First Studio Recordings (Inner Ear",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bina__soft-rage",
@@ -302,7 +329,20 @@
    "title": "Soft Rage",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "blue-october__storytelling",
@@ -310,7 +350,14 @@
    "title": "Storytelling",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bob-dylan__the-rolling-thunder-review-fort-worth-tx-1976",
@@ -318,7 +365,14 @@
    "title": "The Rolling Thunder Review: Fort Worth, TX 1976",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "camden-malik__40-acres",
@@ -326,7 +380,20 @@
    "title": "40 Acres",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "carolina-oliveros__ya-rompimos-el-silencio",
@@ -334,7 +401,23 @@
    "title": "Ya Rompimos El Silencio",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "latin"
+   ],
+   "web_src": {
+    "deezer": [
+     "latin"
+    ],
+    "itunes": [
+     "latin"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ciaran__roisin",
@@ -342,7 +425,27 @@
    "title": "Róisín",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "alternative r&b",
+    "neo soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ],
+    "musicbrainz": [
+     "alternative r&b",
+     "neo soul",
+     "neo-psychedelia"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "coliguns__everything-we-love-we-destroy",
@@ -350,7 +453,14 @@
    "title": "Everything We Love, We Destroy",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "computerwife__born-from-a-wish",
@@ -358,7 +468,22 @@
    "title": "Born From A Wish",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dawuna__love-s-arp",
@@ -366,7 +491,20 @@
    "title": "Love’s Arp",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "eddie-9v__down-here",
@@ -374,7 +512,23 @@
    "title": "Down Here",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "edoardo-torbianelli__frederic-chopin-origins",
@@ -382,7 +536,14 @@
    "title": "Frédéric Chopin : Origins",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "evanescence__the-open-door-20th-anniversary-edition",
@@ -390,7 +551,14 @@
    "title": "The Open Door (20th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "girl-tones__precious",
@@ -398,7 +566,23 @@
    "title": "Precious",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "global-underground__thirty",
@@ -406,7 +590,14 @@
    "title": "Thirty",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "good-charlotte__greetings-from-california",
@@ -414,7 +605,20 @@
    "title": "Greetings From California",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gregorian__magical-chants",
@@ -422,7 +626,27 @@
    "title": "Magical Chants",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop",
+    "international pop",
+    "christmas"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "international pop"
+    ],
+    "itunes": [
+     "christmas",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hakos-baelz__mirror-mirror",
@@ -430,7 +654,24 @@
    "title": "Mirror Mirror",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "j-pop",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "j-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hudson-freeman__doom-country",
@@ -438,7 +679,20 @@
    "title": "Doom Country",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jess-kerber__the-world-is-dark-but-i-want-it-to-be-funny",
@@ -446,7 +700,23 @@
    "title": "The World Is Dark, But I Want It To Be Funny",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "folk"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk"
+    ],
+    "itunes": [
+     "folk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jessie-reyez__little-vengeance-is-more-human-than-no-vengeance-at-all",
@@ -454,7 +724,14 @@
    "title": "Little Vengeance (Is More Human Than No Vengeance At All)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "john-coltrane__the-tiberi-tapes",
@@ -462,7 +739,23 @@
    "title": "The Tiberi Tapes",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "johnny-lillie-flynn__beam-cottage",
@@ -470,7 +763,14 @@
    "title": "Beam Cottage",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "johnny-orlando__like-we-re-lovers-deluxe-album",
@@ -478,7 +778,24 @@
    "title": "Like We’re Lovers (Deluxe Album)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "alternative",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "karel-gott__to-nejlepsi-z-nejlepsiho-ii-1965-2018-supraphon",
@@ -486,7 +803,14 @@
    "title": "To nejlepší z nejlepšího II 1965-2018 (Supraphon)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "karel-gott__trezor-karel-gott-zpiva-pisne-ktere-slozil-supraphon",
@@ -494,7 +818,14 @@
    "title": "Trezor: Karel Gott zpívá písně, které složil (Supraphon)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kiss__rock-and-roll-over-50th-anniversary-edition-eddie-kramer-mix-cd",
@@ -502,7 +833,20 @@
    "title": "Rock And Roll Over (50Th Anniversary Edition Eddie Kramer Mix Cd)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "konvent__firesky",
@@ -510,7 +854,26 @@
    "title": "Firesky",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "death metal",
+    "black metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "death metal",
+     "black metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "kreyson__lada-krizek-5cd-box",
@@ -518,7 +881,14 @@
    "title": "Láďa Křížek (5Cd Box),",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lammping__so-what-so-what",
@@ -526,7 +896,14 @@
    "title": "So What, So What?",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "library-card__peeling-an-orange-in-just-one-go",
@@ -534,7 +911,27 @@
    "title": "Peeling An Orange In Just One Go",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie pop",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mike-ladd__nonechosen",
@@ -542,7 +939,23 @@
    "title": "Nonechosen",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ],
+    "itunes": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "miles-davis-john-coltrane__the-complete-columbia-recordings-1955-1961",
@@ -550,7 +963,20 @@
    "title": "The Complete Columbia Recordings 1955-1961",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "motorhead__orgasmatron-40th-anniversary-edition",
@@ -558,7 +984,20 @@
    "title": "Orgasmatron (40th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "new-junk-city__where-could-i-go",
@@ -566,7 +1005,29 @@
    "title": "Where Could I Go?",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "punk",
+    "punk rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "musicbrainz": [
+     "indie rock",
+     "punk",
+     "punk rock",
+     "rock and roll"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "oisin-mod__canary",
@@ -574,7 +1035,28 @@
    "title": "Canary",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock",
+    "rock pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock",
+     "indie rock",
+     "rock pop"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "p1harmony__blow-up",
@@ -582,7 +1064,24 @@
    "title": "Blow Up",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "pavel-cadek-a-ucellova-skupina__cellem-vpred-tour",
@@ -590,7 +1089,14 @@
    "title": "Cellem Vpřed! Tour",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rebounder__downtown-people",
@@ -598,7 +1104,25 @@
    "title": "Downtown People",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "roxy-music__for-your-pleasure-50th-anniversary-edition",
@@ -606,7 +1130,23 @@
    "title": "For Your Pleasure (50th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ruzni__les-miserables-40th-anniversary-all-star-cast",
@@ -614,7 +1154,20 @@
    "title": "Les Miserables (40th Anniversary All-Star Cast)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soundtrack"
+   ],
+   "web_src": {
+    "itunes": [
+     "soundtrack"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "scott-frenzel__the-man-on-the-moon",
@@ -622,7 +1175,25 @@
    "title": "The Man On The Moon",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop",
+    "singer-songwriter"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "singer-songwriter"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "spice-girls__the-singles-collection",
@@ -630,7 +1201,23 @@
    "title": "The Singles Collection",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tom-pettty-the-heartbreakers__no-sleep-til-l-a",
@@ -638,7 +1225,14 @@
    "title": "No Sleep Til L.a.",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tom-petty-the-heartbreakers__origins-1971-1978-6x-cd-album",
@@ -646,7 +1240,14 @@
    "title": "Origins 1971-1978 (6X Cd Album)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "travis-japan__jewelry-box",
@@ -654,7 +1255,14 @@
    "title": "Jewelry Box",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "twisted-teens__the-holy-cross-tigers",
@@ -662,7 +1270,33 @@
    "title": "The Holy Cross Tigers",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "alternative country",
+    "cowpunk"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "alternative country",
+     "cowpunk",
+     "garage punk",
+     "garage rock",
+     "punk blues",
+     "slacker rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "untitled-halo__untitled-halo",
@@ -670,7 +1304,20 @@
    "title": "Untitled (Halo)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "upstate__abalone",
@@ -678,7 +1325,25 @@
    "title": "Abalone",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter",
+    "folk"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk",
+     "singer-songwriter"
+    ],
+    "itunes": [
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "will-carlisle__the-universal-bubba",
@@ -686,7 +1351,14 @@
    "title": "The Universal Bubba",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "yoo-doo-right__build-and-rest-by-the-shepherd-s-light",
@@ -694,7 +1366,23 @@
    "title": "Build And Rest By The Shepherd’s Light",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bo-staloch__too-big-too-big",
@@ -702,7 +1390,23 @@
    "title": "Too Big, Too Big",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter"
+   ],
+   "web_src": {
+    "deezer": [
+     "singer-songwriter"
+    ],
+    "itunes": [
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "westerman__reception",
@@ -710,7 +1414,23 @@
    "title": "Reception",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "heart-of-woman__eternal-fade",
@@ -718,7 +1438,24 @@
    "title": "Eternal Fade",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "dance"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ],
+    "itunes": [
+     "dance"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rescene__pulse",
@@ -726,7 +1463,20 @@
    "title": "Pulse",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "k-pop"
+   ],
+   "web_src": {
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "tws__to-us",
@@ -734,7 +1484,24 @@
    "title": "To Us",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "xikers__route-zero-the-calling",
@@ -742,7 +1509,26 @@
    "title": "Route Zero : The Calling",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "asian",
+    "k-pop",
+    "electronic"
+   ],
+   "web_src": {
+    "deezer": [
+     "asian",
+     "electronic"
+    ],
+    "itunes": [
+     "k-pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "daniel-landa__zito",

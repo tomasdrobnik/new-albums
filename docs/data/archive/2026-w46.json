@@ -137,7 +137,26 @@
    "title": "Live At Max’s Kansas City",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock and roll",
+    "rock & roll",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock",
+     "rock and roll"
+    ],
+    "itunes": [
+     "rock & roll"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "andrea-bocelli__rarities-collectors-edition",
@@ -145,7 +164,14 @@
    "title": "Rarities: Collectors Edition",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "appleseed__morning-blue",
@@ -153,7 +179,25 @@
    "title": "Morning Blue",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "b-b-king__the-montreux-years",
@@ -161,7 +205,25 @@
    "title": "The Montreux Years",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "blues",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock",
+     "blues"
+    ],
+    "itunes": [
+     "blues"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bby__2",
@@ -169,7 +231,22 @@
    "title": "2",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bob-weir__blue-mountain-10th-anniversary-deluxe-edition",
@@ -177,7 +254,14 @@
    "title": "Blue Mountain (10th Anniversary Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bodywash__laughing-at-noise",
@@ -185,7 +269,30 @@
    "title": "Laughing At Noise",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "alternative rock",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "alternative rock",
+     "indie rock",
+     "shoegaze"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bon-iver__22-a-million-10th-anniversary-edition",
@@ -193,7 +300,14 @@
    "title": "22, A Million (10th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cikho__stargazer",
@@ -201,7 +315,23 @@
    "title": "Stargazer",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "creed__weathered-25th-anniversary-deluxe-edition",
@@ -209,7 +339,20 @@
    "title": "Weathered (25th Anniversary Deluxe Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "diana-krall__the-look-of-love-25th-anniversary-edition",
@@ -217,7 +360,23 @@
    "title": "The Look Of Love (25th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "don-was__live-dispatch-vol-1-blues-for-allah-26",
@@ -225,7 +384,23 @@
    "title": "Live Dispatch Vol. 1: Blues For Allah ’26",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "eric-clapton__the-road-to-escondido-20th-anniversary-enhanced-edition",
@@ -233,7 +408,14 @@
    "title": "The Road To Escondido - 20th Anniversary Enhanced Edition",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "felsmann-tiley__reinterpretations-3",
@@ -241,7 +423,14 @@
    "title": "Reinterpretations #3",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gautier-capucon__danny-elfman-cello-concerto-film-music",
@@ -249,7 +438,25 @@
    "title": "Danny Elfman: Cello Concerto & Film Music",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "classical",
+    "soundtrack"
+   ],
+   "web_src": {
+    "deezer": [
+     "classical",
+     "soundtrack"
+    ],
+    "itunes": [
+     "classical"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gracie-abrams__daughter-from-hell-deluxe",
@@ -257,7 +464,22 @@
    "title": "Daughter From Hell (Deluxe)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "joe-strummer-003__the-101ers-years",
@@ -265,7 +487,14 @@
    "title": "The 101Ers Years",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "laibach__musick-encore",
@@ -273,7 +502,23 @@
    "title": "Musick - Encore",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lorenzo-senni__all-ages",
@@ -281,7 +526,26 @@
    "title": "All Ages",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic"
+    ],
+    "itunes": [
+     "electronic"
+    ],
+    "musicbrainz": [
+     "electronic"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "louar__stunnaman",
@@ -289,7 +553,27 @@
    "title": "Stunnaman",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "african",
+    "soul"
+   ],
+   "web_src": {
+    "deezer": [
+     "african",
+     "r&b"
+    ],
+    "itunes": [
+     "r&b",
+     "soul"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mez__electric-future-gangster",
@@ -297,7 +581,20 @@
    "title": "Electric Future Gangster",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "micah-martin__all-i-need",
@@ -305,7 +602,14 @@
    "title": "All I Need",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mph__here-forever",
@@ -313,7 +617,29 @@
    "title": "Here, Forever",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "dance",
+    "2-step",
+    "speed garage"
+   ],
+   "web_src": {
+    "deezer": [
+     "dance"
+    ],
+    "itunes": [
+     "dance"
+    ],
+    "musicbrainz": [
+     "2-step",
+     "speed garage"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rafa__fuck-you-pay-me",
@@ -321,7 +647,20 @@
    "title": "Fuck You Pay Me",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "redd__heaven-s-here",
@@ -329,7 +668,20 @@
    "title": "Heaven’s Here",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sebadoah__harmacy-30th-anniversary-expanded-edition",
@@ -337,7 +689,14 @@
    "title": "Harmacy (30th Anniversary Expanded Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "seether__rare-on-air",
@@ -345,7 +704,23 @@
    "title": "Rare On Air",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sheherazaad__khudgarzi",
@@ -353,7 +728,27 @@
    "title": "Khudgarzi",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "contemporary folk",
+    "alternative folk",
+    "experimental"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "contemporary folk",
+     "alternative folk",
+     "experimental"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sigur-ros__takk-bluray",
@@ -361,7 +756,14 @@
    "title": "Takk... (BluRay)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "st-panther__east-side-love-story",
@@ -369,7 +771,24 @@
    "title": "East Side Love Story",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "r&b",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-blasting-company__over-the-garden-wall-10th-anniversary",
@@ -377,7 +796,14 @@
    "title": "Over The Garden Wall (10th Anniversary)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "valentin-hadjadj__coward-soundtrack",
@@ -385,7 +811,23 @@
    "title": "Coward (soundtrack)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "soundtrack"
+   ],
+   "web_src": {
+    "deezer": [
+     "soundtrack"
+    ],
+    "itunes": [
+     "soundtrack"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "anna-mcclellan__south-of-dodge",
@@ -393,7 +835,28 @@
    "title": "South Of Dodge",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "indie pop",
+    "folk"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock",
+     "folk"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "horsepower__happiest-day-of-my-life",
@@ -401,7 +864,22 @@
    "title": "Happiest Day Of My Life",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "marsy__magic",
@@ -409,7 +887,24 @@
    "title": "Magic",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mother-soki__act-2",
@@ -417,7 +912,20 @@
    "title": "Act 2",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "buena-vista-social-club__buena-vista-social-club-at-carnegie-hall",

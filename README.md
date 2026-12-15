@@ -3,6 +3,7 @@
 Weekly flow: musicserver.cz "Nové desky" article → JSON (artist, title, genre tags) → checklist page → Spotify playlist with whole albums.
 
 - `scraper/scrape.py` – finds the newest "Nové desky" article, extracts artist / title / genre tags only (no descriptions), writes `docs/data/archive/YYYY-wWW.json`, `index.json`, `tags.json`.
+- `scraper/webtags.py` – for "Also released" and EP items (no genre in the article) looks the album up in Deezer, iTunes/Apple Music and MusicBrainz (no API keys). A source counts only when artist and title match exactly; genres from all matching sources are merged, ranked by agreement, max 3, stored as `web_tags` (+ `web_src` per source). Runs automatically in `scrape.py` (`--no-web-tags` to skip); backfill or refresh with `python scraper/webtags.py docs/data/archive/*.json`.
 - `.github/workflows/weekly.yml` – runs Wed 15:30 UTC (+ Thu/Fri fallbacks), commits new data. Idempotent.
 - Notification: when a new week is stored, the Action emails you (`scraper/notify.py`, SMTP) with a button straight to the page for that week. Needs repo secrets `SMTP_USER` (iCloud address) and `SMTP_PASS` (Apple app-specific password); optional `SMTP_HOST` (default smtp.mail.me.com) and `NOTIFY_TO`. Without the secrets it falls back to a GitHub issue (label `new-week`). Re-send: Run workflow with `notify_week` = e.g. `2026-w42`.
 - `docs/index.html` – static page (GitHub Pages). Sections are collapsible (genre highlights open, the rest collapsed). Highlights show the article text, loaded live from musicserver.cz through the r.jina.ai reader in your browser and cached locally; it is not stored in the repo. Favourite tags preselect albums; you tick/untick; "Find on Spotify" matches albums; you review; "Create playlist" builds a private playlist with all tracks of the confirmed albums.
@@ -26,6 +27,6 @@ python scraper/scrape.py --dry-run --url "https://musicserver.cz/clanek/79858/no
 
 ## Known limits
 
-- Only ~25 albums per week carry a genre line in the article; the rest are listed untagged and never preselected.
+- Only ~25 albums per week carry a genre line in the article. Also/EP items get web genres where a database confirms the album (shown as dashed tags, they count for preselect); reissues and unmatched items stay untagged and are never preselected.
 - Spotify Development Mode (since Feb 2026): Premium owner, max 5 users, search max 10 results, playlist items endpoints are `/items`. See https://developer.spotify.com/documentation/web-api/tutorials/february-2026-migration-guide
 - Personal use only; the site's footer restricts reuse of its content, so only factual metadata is stored.

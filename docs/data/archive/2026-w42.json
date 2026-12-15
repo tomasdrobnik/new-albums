@@ -226,7 +226,25 @@
    "title": "Anjunabeats Volume 17",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "trance",
+    "dance"
+   ],
+   "web_src": {
+    "deezer": [
+     "dance",
+     "trance"
+    ],
+    "itunes": [
+     "trance"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "amy-winehouse__back-to-black-20th-anniversary",
@@ -234,7 +252,14 @@
    "title": "Back To Black - 20th Anniversary",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "aurat__silhouette",
@@ -242,7 +267,23 @@
    "title": "Silhouette",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "axis-sova__flowerage",
@@ -250,7 +291,25 @@
    "title": "Flowerage",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bally-baby__the-last-sipper",
@@ -258,7 +317,20 @@
    "title": "The Last Sipper",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bill-nace-mike-polizze__live-at-pageant-soloveev",
@@ -266,7 +338,14 @@
    "title": "Live At Pageant : Soloveev",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "bruce-dickinson__accident-of-birth-2026-mix",
@@ -274,7 +353,23 @@
    "title": "Accident Of Birth (2026 Mix)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "claud__me-and-the-music",
@@ -282,7 +377,20 @@
    "title": "Me And The Music",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "comet__autopsy-of-me",
@@ -290,7 +398,24 @@
    "title": "Autopsy Of Me",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "cyrille-dubois__benjamin-britten-en-francais",
@@ -298,7 +423,14 @@
    "title": "Benjamin Britten: En Francais!",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dazy__maximumblastsuperloud-vol-2-24-songs-from-2023-2026",
@@ -306,7 +438,23 @@
    "title": "Maximumblastsuperloud Vol. 2: 24 Songs From 2023-2026",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "de-la-soul__stakes-is-high-30th-anniversary-edition",
@@ -314,7 +462,14 @@
    "title": "Stakes Is High (30th Anniversary Edition)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dis-fig__what-to-make-of-these-mortal-hands",
@@ -322,7 +477,29 @@
    "title": "What To Make Of These Mortal Hands",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "post-industrial",
+    "electronic"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "electronic"
+    ],
+    "itunes": [
+     "alternative"
+    ],
+    "musicbrainz": [
+     "post-industrial"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dj-suzy__kira-krash",
@@ -330,7 +507,23 @@
    "title": "Kira Krash",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ecce-shnak__dandy-variances",
@@ -338,7 +531,14 @@
    "title": "Dandy Variances",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "edward-gardner__bela-bartok-the-miraculous-mandarin-suite-the-wooden-prince",
@@ -346,7 +546,14 @@
    "title": "Béla Bartók : The Miraculous Mandarin Suite, The Wooden Prince",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ellise__bedroom-confessional-xtras",
@@ -354,7 +561,20 @@
    "title": "Bedroom Confessional (Xtras)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "fake-names__punk-ruins",
@@ -362,7 +582,23 @@
    "title": "Punk Ruins",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "fine__jazz-dreams",
@@ -370,7 +606,23 @@
    "title": "Jazz Dreams",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "foot-ox__topanga-canyon",
@@ -378,7 +630,27 @@
    "title": "Topanga Canyon",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "folk",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock",
+     "folk"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "frank-sinatra__sinatra-at-the-sands",
@@ -386,7 +658,31 @@
    "title": "Sinatra At The Sands",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz",
+    "swing",
+    "vocal jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ],
+    "musicbrainz": [
+     "swing",
+     "vocal jazz",
+     "big band",
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "gdp__cross-off-matthew",
@@ -394,7 +690,22 @@
    "title": "Cross Off Matthew",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop",
+    "r&b"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop",
+     "r&b"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "glasswaves__while",
@@ -402,7 +713,22 @@
    "title": "While",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "grumpy__unfindable-ring",
@@ -410,7 +736,24 @@
    "title": "Unfindable Ring",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hawkwind__friends-relations-vol-6",
@@ -418,7 +761,14 @@
    "title": "Friends & Relations Vol. 6",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "hot-freaks__soft-body",
@@ -426,7 +776,22 @@
    "title": "Soft Body",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie pop",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ignea__monumental",
@@ -434,7 +799,26 @@
    "title": "Monumental",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "death metal",
+    "black metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "death metal",
+     "black metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "igor-levit__l-van-beethoven-a-schoenberg-resistance",
@@ -442,7 +826,14 @@
    "title": "L. Van Beethoven / A. Schoenberg : Resistance",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jeffrey-silverstein__doggone",
@@ -450,7 +841,20 @@
    "title": "Doggone",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "country"
+   ],
+   "web_src": {
+    "deezer": [
+     "country"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jimmy-webb__yours-for-the-taking-the-found-songs-of-jimmy-webb",
@@ -458,7 +862,25 @@
    "title": "Yours For The Taking: The Found Songs Of Jimmy Webb",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop",
+     "singer-songwriter"
+    ],
+    "itunes": [
+     "singer-songwriter"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "joeyy__fade-into-obscurity",
@@ -466,7 +888,20 @@
    "title": "Fade Into Obscurity",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "jonah-kagen__eternity-of-anything",
@@ -474,7 +909,20 @@
    "title": "Eternity Of Anything",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "josh-johnson__animative",
@@ -482,7 +930,23 @@
    "title": "Animative",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ],
+    "itunes": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "lamplight__lick-the-spoon-let-it-soften",
@@ -490,7 +954,22 @@
    "title": "Lick The Spoon Let It Soften",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "like-roses__after-it-ends",
@@ -498,7 +977,26 @@
    "title": "After It Ends",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "punk",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "punk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "michael-nau__popfly",
@@ -506,7 +1004,23 @@
    "title": "Popfly",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "mike-reed-s-separatist-party__sing-the-color-blue",
@@ -514,7 +1028,20 @@
    "title": "Sing The Color Blue",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "jazz"
+   ],
+   "web_src": {
+    "deezer": [
+     "jazz"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "oleka__human-error",
@@ -522,7 +1049,23 @@
    "title": "Human Error",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "penelope-road__maybe-in-time",
@@ -530,7 +1073,23 @@
    "title": "Maybe In Time",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "pet-fox__balance",
@@ -538,7 +1097,27 @@
    "title": "Balance",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie pop",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "porcelain__today-s-minor-victories",
@@ -546,7 +1125,28 @@
    "title": "Today’s Minor Victories",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock",
+    "indie rock",
+    "rock pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock",
+     "indie rock",
+     "rock pop"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "queen-of-jeans__hard-sweet",
@@ -554,7 +1154,22 @@
    "title": "Hard/Sweet",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "raffi__love-is-everywhere",
@@ -562,7 +1177,23 @@
    "title": "Love Is Everywhere",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "children's music"
+   ],
+   "web_src": {
+    "deezer": [
+     "children's music"
+    ],
+    "itunes": [
+     "children's music"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rayland-baxter__true-violet",
@@ -570,7 +1201,24 @@
    "title": "True Violet",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "singer-songwriter",
+    "americana"
+   ],
+   "web_src": {
+    "deezer": [
+     "singer-songwriter"
+    ],
+    "itunes": [
+     "americana"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "rickshaw-billie-s-burger-patrol__ca-h-grab",
@@ -578,7 +1226,24 @@
    "title": "Ca$h Grab",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "savak__door-deals-and-debt-an-essential-collection-from-the-first-10-years",
@@ -586,7 +1251,23 @@
    "title": "Door Deals And Debt: An Essential Collection From The First 10 Years",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sen-morimoto__time-is-on-your-side",
@@ -594,7 +1275,23 @@
    "title": "Time Is On Your Side",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "small-pond__soft-burn",
@@ -602,7 +1299,22 @@
    "title": "Soft Burn",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "sour-widows__sigil",
@@ -610,7 +1322,22 @@
    "title": "Sigil",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "surf7__whoville",
@@ -618,7 +1345,20 @@
    "title": "Whoville",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "surprise-chief__frogs-in-a-pond",
@@ -626,7 +1366,14 @@
    "title": "Frogs In A Pond",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "swervedriver__raise-demos",
@@ -634,7 +1381,23 @@
    "title": "Raise: Demos",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-cat-s-miaow__when-you-smiled-and-turned-away",
@@ -642,7 +1405,27 @@
    "title": "When You Smiled And Turned Away",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "indie pop",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-connells__darker-days-40th-anniversary",
@@ -650,7 +1433,25 @@
    "title": "Darker Days (40th Anniversary)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-doors__unbound-and-dangerous-bluray",
@@ -658,7 +1459,20 @@
    "title": "Unbound And Dangerous (BluRay)",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-hails__duckpond",
@@ -666,7 +1480,28 @@
    "title": "Duckpond",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock",
+    "indie pop",
+    "indie rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock",
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "the-nerves__the-nerves",
@@ -674,7 +1509,28 @@
    "title": "The Nerves",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative",
+    "indie rock",
+    "rock pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "rock",
+     "indie rock",
+     "rock pop"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "toosi__platinum-heart-2",
@@ -682,7 +1538,14 @@
    "title": "Platinum Heart 2",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "total-tommy__trapezoid",
@@ -690,7 +1553,23 @@
    "title": "Trapezoid",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "triada__exuvia",
@@ -698,7 +1577,23 @@
    "title": "Exuvia",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "latin"
+   ],
+   "web_src": {
+    "deezer": [
+     "latin"
+    ],
+    "itunes": [
+     "latin"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "vrsty__icon",
@@ -706,7 +1601,20 @@
    "title": "Icon",
    "kind": "also",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "dj-python__to-accomplish-many-things",
@@ -714,7 +1622,23 @@
    "title": "To Accomplish Many Things",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "electronic"
+   ],
+   "web_src": {
+    "deezer": [
+     "electronic"
+    ],
+    "itunes": [
+     "electronic"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "isabel-dumaa__reverie",
@@ -722,7 +1646,23 @@
    "title": "Reverie",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "pop"
+    ],
+    "itunes": [
+     "pop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "marfa__we-ll-all-be-okay",
@@ -730,7 +1670,20 @@
    "title": "We’ll All Be Okay",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "niis__play-niis",
@@ -738,7 +1691,24 @@
    "title": "Play Niis",
    "kind": "ep",
    "tags": [],
-   "tags_raw": ""
+   "tags_raw": "",
+   "web_tags": [
+    "punk",
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "punk"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
   },
   {
    "id": "ales-brichta__ruze-pro-algernon-remastered-2026-supraphon",

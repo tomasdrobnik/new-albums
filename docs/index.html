@@ -24,6 +24,9 @@
   .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   .chip { display:inline-flex; gap:4px; align-items:center; background:var(--chip); border-radius:99px; padding:1px 9px; font-size:12px; }
   .chip.fav { background:var(--hi); color:var(--fg); }
+  .chip.web { background:none; border:1px dashed var(--mut); padding:0 8px; }
+  .chip.web.fav { background:var(--hi); border-color:var(--acc); }
+  .webnote { font-size:12px; color:var(--mut); padding:6px 4px 2px; }
   .chip button { border:0; background:none; padding:0 0 0 2px; line-height:1; color:var(--mut); }
   h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--mut); margin:18px 0 6px; }
   .album { display:grid; grid-template-columns:22px 1fr; gap:2px 8px; padding:7px 4px; border-bottom:1px solid var(--line); }
@@ -221,8 +224,13 @@ function descHtml(a) {
   return `<details class="desc" data-desc="${esc(a.id)}" ${state.descClosed.has(a.id) ? "" : "open"}><summary>Article text</summary>${p.map((x) => `<p>${esc(x)}</p>`).join("")}${link}</details>`;
 }
 
+// article tags + genres confirmed in Deezer / Apple Music / MusicBrainz (also & EP items)
+const allTags = (a) => a.tags.concat(a.web_tags || []);
+const SRC_NAME = { deezer: "Deezer", itunes: "Apple Music", musicbrainz: "MusicBrainz" };
+const isFav = (t) => state.fav.some((f) => t.includes(f));
+
 function favMatch(a) {
-  return a.tags.some((t) => state.fav.some((f) => t.includes(f) || f.includes(t)));
+  return allTags(a).some((t) => state.fav.some((f) => t.includes(f)));
 }
 const preselected = () => state.albums.filter(favMatch).map((a) => a.id);
 const saveSel = () => ls.set("na.sel." + state.weekFile, [...state.sel]);
@@ -235,7 +243,7 @@ function visible(a) {
   if (a.kind === "reissue" && !$("showRe").checked) return false;
   const q = $("filter").value.trim().toLowerCase();
   if (!q) return true;
-  return (a.artist + " " + a.title + " " + a.tags.join(" ")).toLowerCase().includes(q);
+  return (a.artist + " " + a.title + " " + allTags(a).join(" ")).toLowerCase().includes(q);
 }
 
 function render() {
@@ -247,9 +255,14 @@ function render() {
     // filtering opens every section so matches are visible
     const open = state.open.has(k) || !!$("filter").value.trim();
     html += `<details class="sec" data-kind="${k}" ${open ? "open" : ""}><summary>${KIND_LABEL[k]} (${groups[k].length})</summary><section class="card">`;
+    if (groups[k].some((a) => a.web_tags)) html += `<div class="webnote">Dashed tags: genres from Deezer, Apple Music and MusicBrainz where artist and title match exactly (hover a tag for its sources). Not from the article.</div>`;
     for (const a of groups[k]) {
       const m = state.matches[a.id];
-      const tags = a.tags.map((t) => `<span class="chip ${state.fav.some((f) => t.includes(f) || f.includes(t)) ? "fav" : ""}">${esc(t)}</span>`).join("");
+      const tags = a.tags.map((t) => `<span class="chip ${isFav(t) ? "fav" : ""}">${esc(t)}</span>`).join("")
+        + (a.web_tags || []).map((t) => {
+          const src = Object.keys(a.web_src || {}).filter((k) => a.web_src[k].includes(t)).map((k) => SRC_NAME[k] || k);
+          return `<span class="chip web ${isFav(t) ? "fav" : ""}" title="Genre from ${esc(src.join(", "))}">${esc(t)}</span>`;
+        }).join("");
       html += `<div class="album" data-id="${esc(a.id)}">
         <input type="checkbox" ${state.sel.has(a.id) ? "checked" : ""} aria-label="Select ${esc(a.title)}">
         <div class="t"><b>${esc(a.artist)}</b> – ${esc(a.title)}<div class="tags">${tags}</div></div>
