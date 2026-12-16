@@ -1,0 +1,519 @@
+{
+ "week": 49,
+ "year": 2026,
+ "source_url": "https://musicserver.cz/clanek/80489/nove-desky-49-2026-od-marka-ztraceneho-pres-doro-po-ozzyho-osbourna",
+ "published": null,
+ "release_note": "V pátek 11. prosince vyšly tyto nové tituly:",
+ "fetched_at": "2026-12-16T22:42:28+00:00",
+ "albums": [
+  {
+   "id": "marek-ztraceny__letenska-plan-2026",
+   "artist": "Marek Ztracený",
+   "title": "Letenská pláň 2026",
+   "kind": "main",
+   "tags": [
+    "pop"
+   ],
+   "tags_raw": "pop"
+  },
+  {
+   "id": "doro__wild-at-heart",
+   "artist": "Doro",
+   "title": "Wild At Heart",
+   "kind": "main",
+   "tags": [
+    "heavy metal"
+   ],
+   "tags_raw": "heavy metal"
+  },
+  {
+   "id": "ozzy-osbourne-black-sabbath__back-to-the-beginning",
+   "artist": "Ozzy Osbourne & Black Sabbath",
+   "title": "Back To The Beginning",
+   "kind": "main",
+   "tags": [
+    "hard rock",
+    "heavy metal"
+   ],
+   "tags_raw": "hard rock / heavy metal"
+  },
+  {
+   "id": "dne-aid-kid__donostia-soundtrack",
+   "artist": "dné, Aid Kid",
+   "title": "Donostia (soundtrack)",
+   "kind": "main",
+   "tags": [
+    "electronica",
+    "soundtrack"
+   ],
+   "tags_raw": "electronica / filmová hudba"
+  },
+  {
+   "id": "robbie-bennett__circulation-steloken",
+   "artist": "Robbie Bennett",
+   "title": "Circulation / Steloken",
+   "kind": "main",
+   "tags": [
+    "ambient",
+    "new age",
+    "electronica"
+   ],
+   "tags_raw": "ambient / new age / electronica"
+  },
+  {
+   "id": "jiri-rain__acoustica-i",
+   "artist": "Jiří Rain",
+   "title": "Acoustica I",
+   "kind": "main",
+   "tags": [
+    "akustický rock",
+    "folk-rock"
+   ],
+   "tags_raw": "akustický rock / folk-rock"
+  },
+  {
+   "id": "aether-realm__season-of-bloodshed",
+   "artist": "Aether Realm",
+   "title": "Season Of Bloodshed",
+   "kind": "main",
+   "tags": [
+    "melodický death metal"
+   ],
+   "tags_raw": "melodický death metal"
+  },
+  {
+   "id": "war__cruelwrld",
+   "artist": "@War",
+   "title": "Cruelwrld",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "billy-bragg-and-wilco__mermaid-avenue-the-complete-sessions",
+   "artist": "Billy Bragg And Wilco",
+   "title": "Mermaid Avenue: The Complete Sessions",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "folk",
+    "alternative rock",
+    "country rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "folk"
+    ],
+    "itunes": [
+     "folk"
+    ],
+    "musicbrainz": [
+     "alternative rock",
+     "country rock",
+     "folk",
+     "folk rock",
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "bush__razorblade-suitcase-deluxe-edition",
+   "artist": "Bush",
+   "title": "Razorblade Suitcase (Deluxe Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ],
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "crown-lands__apocalypse-limited-edition-deluxe-edition",
+   "artist": "Crown Lands",
+   "title": "Apocalypse (Limited Edition, Deluxe Edition)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "itunes": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "erykah-badu-alchemist__before-the-world-blows",
+   "artist": "Erykah Badu, Alchemist",
+   "title": "Before The World Blows",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "r&b"
+   ],
+   "web_src": {
+    "deezer": [
+     "r&b"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "iron-maiden__studio-album-collection-part-1",
+   "artist": "Iron Maiden",
+   "title": "Studio Album Collection Part 1",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "nightwish__the-greatest-30-years-on-earth",
+   "artist": "Nightwish",
+   "title": "The Greatest 30 Years On Earth",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "metal"
+   ],
+   "web_src": {
+    "deezer": [
+     "metal"
+    ],
+    "itunes": [
+     "metal"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "panda-bear__pb-band-live-25-at-power-station",
+   "artist": "Panda Bear",
+   "title": "PB Band Live 25 At Power Station",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative"
+    ],
+    "itunes": [
+     "alternative"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "paul-mccartney__the-boys-of-dungeon-lane-specialni-edice",
+   "artist": "Paul McCartney",
+   "title": "The Boys Of Dungeon Lane (Speciální Edice)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "post-malone__stoney-10th-anniversary",
+   "artist": "Post Malone",
+   "title": "Stoney (10th Anniversary)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "hip hop"
+   ],
+   "web_src": {
+    "deezer": [
+     "hip hop"
+    ],
+    "itunes": [
+     "hip hop"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "scissor-sisters__ta-dah-20th-anniversary",
+   "artist": "Scissor Sisters",
+   "title": "Ta-Dah (20th Anniversary)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "van-morrison__the-best-of-van-morrison",
+   "artist": "Van Morrison",
+   "title": "The Best Of Van Morrison",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "blues rock",
+    "blue-eyed soul",
+    "blues"
+   ],
+   "web_src": {
+    "musicbrainz": [
+     "blues rock",
+     "rock",
+     "pop",
+     "blue-eyed soul",
+     "blues",
+     "folk rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "victoryland__my-heart-is-a-room-with-no-cameras-in-it-deluxe",
+   "artist": "Victoryland",
+   "title": "My Heart Is A Room With No Cameras In It (Deluxe)",
+   "kind": "also",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "rock"
+   ],
+   "web_src": {
+    "deezer": [
+     "rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "ricardo-mullins__k-p-in-christmas-closing",
+   "artist": "Ricardo Mullins",
+   "title": "K&P In Christmas Closing",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [],
+   "web_src": {},
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "the-deep__quest",
+   "artist": "The Deep",
+   "title": "Quest",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "dance",
+    "pop"
+   ],
+   "web_src": {
+    "deezer": [
+     "dance",
+     "pop"
+    ],
+    "itunes": [
+     "dance"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "whitmer-thomas__green-room-blues",
+   "artist": "Whitmer Thomas",
+   "title": "Green Room Blues",
+   "kind": "ep",
+   "tags": [],
+   "tags_raw": "",
+   "web_tags": [
+    "indie rock",
+    "indie pop",
+    "alternative"
+   ],
+   "web_src": {
+    "deezer": [
+     "alternative",
+     "indie pop",
+     "indie rock",
+     "rock"
+    ],
+    "itunes": [
+     "indie rock"
+    ]
+   },
+   "web_checked": [
+    "deezer",
+    "itunes",
+    "musicbrainz"
+   ]
+  },
+  {
+   "id": "air__10-000-hz-legend",
+   "artist": "Air",
+   "title": "10 000 Hz Legend",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "air__the-virgin-suicides-redux",
+   "artist": "Air",
+   "title": "The Virgin Suicides Redux",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "john-fogerty__centerfield",
+   "artist": "John Fogerty",
+   "title": "Centerfield",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "obituary__darkest-day",
+   "artist": "Obituary",
+   "title": "Darkest Day",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "obituary__xecutioner-s-return",
+   "artist": "Obituary",
+   "title": "Xecutioner's Return",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "prince__3121",
+   "artist": "Prince",
+   "title": "3121",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "ryuichi-sakamoto__1996",
+   "artist": "Ryuichi Sakamoto",
+   "title": "1996",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "throwing-muses__throwing-muses",
+   "artist": "Throwing Muses",
+   "title": "Throwing Muses",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  },
+  {
+   "id": "neco-neco__kapela-plna-sexy-majonezy",
+   "artist": "něco něco",
+   "title": "kapela plná sexy majonézy",
+   "kind": "reissue",
+   "tags": [],
+   "tags_raw": ""
+  }
+ ]
+}
