@@ -177,38 +177,60 @@ async function loadWeek(file) {
 const slug = (s) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/ /g, "-");
 const mdText = (s) => s.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*\*|__/g, "").replace(/(^|\s)_([^_]+)_(?=\s|$)/g, "$1$2").trim();
 
+const articleParas = (body) => body.split(/\n\s*\n/).map((x) => x.trim())
+  .filter((x) => x && !/^\[?!\[/.test(x) && !/^\[Video \d+\]/.test(x) && !/^(#|Tweet|DOPORUČENÉ)/i.test(x) && !/^\[[^\]]+\]\([^)]*\)[^\n]* - /.test(x))
+  .map(mdText).filter((x) => x.length > 1);
+const headId = (head) => { head = mdText(head); const d = head.indexOf(" - "); return d < 0 ? null : slug(head.slice(0, d)) + "__" + slug(head.slice(d + 3)); };
+
 function parseArticleMd(md) {
   const out = {};
+  // 1) blocks with a bold "**Artist - Title**" heading followed by "žánr: ..."
   for (const block of md.split(/\n\s*\* \* \*\s*\n/)) {
     const m = block.match(/\*\*(.+?)\*\*\s*\n\s*žánr:[^\n]*\n([\s\S]*)/);
-    if (!m) continue;
-    const head = mdText(m[1]);
-    const dash = head.indexOf(" - ");
-    if (dash < 0) continue;
-    const id = slug(head.slice(0, dash)) + "__" + slug(head.slice(dash + 3));
-    const paras = m[2].split(/\n\s*\n/).map((p) => p.trim())
-      .filter((p) => p && !/^\[?!\[/.test(p) && !/^(#|Tweet|DOPORUČENÉ)/i.test(p))
-      .map(mdText).filter((p) => p.length > 1);
+    const id = m && headId(m[1]);
+    if (!id) continue;
+    const paras = articleParas(m[2]);
     if (paras.length) out[id] = paras;
   }
+  // 2) fallback for blocks whose heading the reader dropped: use the cover image alt "Image N: Artist - Title"
+  const marks = [...md.matchAll(/^!\[Image \d+:\s*(.+?)\]\([^)]*\)\s*$/gm)];
+  marks.forEach((m, i) => {
+    const id = headId(m[1]);
+    if (!id || out[id]) return;
+    const end = i + 1 < marks.length ? marks[i + 1].index : md.length;
+    const paras = articleParas(md.slice(m.index + m[0].length, end).split(/\n\s*\* \* \*\s*\n/)[0]);
+    if (paras.length) out[id] = paras;
+  });
   return out;
 }
 
-async function loadDescriptions(file, url) {
+async function fetchArticle(url) {
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch("https://r.jina.ai/" + url, { signal: AbortSignal.timeout(60000) });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const d = parseArticleMd(await r.text());
+      if (Object.keys(d).length) return d;
+      throw new Error("no album text found in the response");
+    } catch (e) { last = e; if (i < 2) await sleep(2000 * (i + 1)); }
+  }
+  throw last;
+}
+
+async function loadDescriptions(file, url, force) {
   const key = "na.desc." + file;
-  const cached = ls.get(key, null);
+  const cached = force ? null : ls.get(key, null);
   if (cached && Object.keys(cached).length) { state.desc = cached; state.descState = "ok"; return render(); }
-  state.desc = {}; state.descState = "loading"; render();
+  state.desc = {}; state.descState = "loading"; state.descErr = ""; render();
   try {
-    const r = await fetch("https://r.jina.ai/" + url, { signal: AbortSignal.timeout(45000) });
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    const d = parseArticleMd(await r.text());
+    const d = await fetchArticle(url);
     if (state.weekFile !== file) return;
-    state.desc = d; state.descState = Object.keys(d).length ? "ok" : "fail";
-    if (state.descState === "ok") ls.set(key, d);
+    state.desc = d; state.descState = "ok"; ls.set(key, d);
   } catch (e) {
     if (state.weekFile !== file) return;
-    state.descState = "fail"; log("Article text not loaded (" + e.message + "). Use the source link.");
+    state.descState = "fail"; state.descErr = e.message || String(e);
+    log("Article text not loaded (" + state.descErr + "). Use the source link.");
   }
   render();
 }
@@ -219,6 +241,7 @@ function descHtml(a) {
   const p = state.desc[a.id];
   if (!p) {
     if (state.descState === "loading") return `<div class="desc mut">Loading article text… ${link}</div>`;
+    if (state.descState === "fail") return `<div class="desc mut">Article text not loaded (${esc(state.descErr)}). <a href="#" data-retry-desc>Retry</a> ${link}</div>`;
     return `<div class="desc">${link}</div>`;
   }
   return `<details class="desc" data-desc="${esc(a.id)}" ${state.descClosed.has(a.id) ? "" : "open"}><summary>Article text</summary>${p.map((x) => `<p>${esc(x)}</p>`).join("")}${link}</details>`;
@@ -523,6 +546,7 @@ $("list").addEventListener("toggle", (e) => {
   if (t.dataset?.desc) t.open ? state.descClosed.delete(t.dataset.desc) : state.descClosed.add(t.dataset.desc);
 }, true);
 $("list").addEventListener("click", (e) => {
+  if (e.target.dataset?.retryDesc !== undefined) { e.preventDefault(); return loadDescriptions(state.weekFile, state.week.source_url, true); }
   const row = e.target.closest(".album"); if (!row) return;
   const id = row.dataset.id;
   if (e.target.dataset.act === "override") return override(id);
