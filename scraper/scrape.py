@@ -255,6 +255,43 @@ def parse(html: str, url: str) -> dict:
     }
 
 
+def parse_text(html: str) -> dict[str, list[str]]:
+    """Article paragraphs for the highlighted ('main') albums: {album id: [paragraph, ...]}."""
+    lines = html_to_lines(html)
+    start = next((i for i, ln in enumerate(lines) if ln.startswith("Vydáno:")), 0)
+    end = next((i for i, ln in enumerate(lines) if ln.startswith(("DOPORUČENÉ ČLÁNKY", "Tweet")) and i > start), len(lines))
+    body = lines[start:end]
+    out: dict[str, list[str]] = {}
+    cur = None
+    for i, ln in enumerate(body):
+        low = ln.lower().strip("*_| ")
+        if low in ("v krátkosti", "dále vychází"):
+            break
+        bm = re.match(r"^\*\*(.+?)\*\*$", ln)
+        if bm and i + 1 < len(body) and body[i + 1].lower().startswith("žánr:"):
+            at = split_artist_title(bm.group(1))
+            cur = slug(at[0]) + "__" + slug(at[1]) if at else None
+            if cur:
+                out[cur] = []
+            continue
+        if bm:  # another heading (sub-section or album without genre) ends this album's text
+            cur = None
+            continue
+        if cur and not ln.lower().startswith("žánr:"):
+            t = ln.replace("**", "").strip()
+            if len(t) > 1 and not re.match(r"^(Video|Tweet)\b", t):
+                out[cur].append(t)
+    return {k: v for k, v in out.items() if v}
+
+
+def write_text(data: dict, html: str) -> Path:
+    name = f"{data['year']}-w{data['week']:02d}.json"
+    (DATA / "text").mkdir(parents=True, exist_ok=True)
+    path = DATA / "text" / name
+    path.write_text(json.dumps(parse_text(html), ensure_ascii=False, indent=1), encoding="utf-8")
+    return path
+
+
 def write_outputs(data: dict) -> Path:
     (DATA / "archive").mkdir(parents=True, exist_ok=True)
     name = f"{data['year']}-w{data['week']:02d}.json"
@@ -288,9 +325,21 @@ def main():
     ap.add_argument("--url")
     ap.add_argument("--html", help="parse this saved HTML file instead of downloading")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--backfill-text", action="store_true", help="download article text for all stored weeks and exit")
     ap.add_argument("--force", action="store_true", help="overwrite an existing week")
     ap.add_argument("--no-web-tags", action="store_true", help="skip the Deezer/iTunes/MusicBrainz genre lookup")
     args = ap.parse_args()
+
+    if args.backfill_text:
+        for w in sorted((DATA / "archive").glob("*.json")):
+            d = json.loads(w.read_text(encoding="utf-8"))
+            if (DATA / "text" / w.name).exists():
+                continue
+            try:
+                print("text", write_text(d, fetch(d["source_url"])).name)
+            except Exception as e:  # noqa: BLE001
+                print(f"warn: {w.name}: {e}", file=sys.stderr)
+        return
 
     url = args.url or find_latest_article()
     wm = re.search(r"nove-desky-(\d+)-(\d{4})", url)
@@ -323,6 +372,7 @@ def main():
         n = webtags.enrich(data)
         print(f"  -> found for {n} items")
     print("wrote", write_outputs(data))
+    print("wrote", write_text(data, html))
 
 
 if __name__ == "__main__":

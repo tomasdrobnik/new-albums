@@ -17,7 +17,7 @@ Weekly pipeline: musicserver.cz "Nové desky" article → JSON → static checkl
 - GitHub Action `weekly.yml`: Wed 15:30 UTC + Thu/Fri 06:30 fallbacks; idempotent ("already stored"), commits only new data
 - Client ID built into `docs/index.html` (`DEFAULT_CLIENT_ID`), so each new browser needs only Connect + Agree
 - Weekly email = SMTP from Action (`scraper/notify.py`, iCloud smtp.mail.me.com:587, secrets SMTP_USER/SMTP_PASS), button → `?week=YYYY-wWW`; fallback GitHub issue (label `new-week`) if secrets missing
-- Article text for genre albums loaded live via `https://r.jina.ai/<article>` (~16 s), cached in localStorage `na.desc.<week>`; NOT stored in repo (site footer forbids reuse)
+- Article text for genre albums: scraper stores it in `docs/data/text/<week>.json` ({album id: [paragraphs]}, `parse_text`, backfill via `scrape.py --backfill-text`); page reads it first, r.jina.ai (retry, Retry link) only as fallback. Decision 2026-12-17: Jina returned HTTP 401 in the browser and public CORS proxies were all dead, so text is now stored in the PUBLIC repo despite the site's reuse restriction
 - Page does Spotify auth with Authorization Code + PKCE in the browser; no client secret; token in localStorage
 
 ---

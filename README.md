@@ -29,4 +29,4 @@ python scraper/scrape.py --dry-run --url "https://musicserver.cz/clanek/79858/no
 
 - Only ~25 albums per week carry a genre line in the article. Also/EP items get web genres where a database confirms the album (shown as dashed tags, they count for preselect); reissues and unmatched items stay untagged and are never preselected.
 - Spotify Development Mode (since Feb 2026): Premium owner, max 5 users, search max 10 results, playlist items endpoints are `/items`. See https://developer.spotify.com/documentation/web-api/tutorials/february-2026-migration-guide
-- Personal use only; the site's footer restricts reuse of its content, so only factual metadata is stored.
+- Personal use only. The site footer restricts reuse of its content; article paragraphs for the highlighted albums are stored in docs/data/text/ at the owner's decision (Dec 2026), so Jina is no longer needed.
